@@ -2,6 +2,31 @@
  {
   "uf": "MA",
   "cidade": "Barreirinhas",
+  "titulo": "Secretaria municipal de turismo e desenvolvimento econômico",
+  "resumo": "",
+  "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-turismo-e-desenvolvimento-economico",
+  "data": "2027-01-01T06:10-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "vista": true,
+  "visto": "2027-01-01T06:10-03:00"
+ },
+ {
+  "uf": "AM",
+  "cidade": "Manaus",
+  "titulo": "Shows musicais e gastronomia marcam celebração do ‘Réveillon da Gente’ na zona Sul",
+  "resumo": "",
+  "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillondagente-zonasul/",
+  "data": "2027-01-01T05:58-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T06:10-03:00"
+ },
+ {
+  "uf": "MA",
+  "cidade": "Barreirinhas",
   "titulo": "Secretaria municipal de assistência social",
   "resumo": "",
   "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-assistencia-social",
