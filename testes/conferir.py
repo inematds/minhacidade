@@ -23,7 +23,7 @@ ve(dc(f"<li>{hoje}</li><h1>{T}</h1><p>Turismo | 29/12/2026 - 10:59</p>") == "29/
 ve(dc(f"<li>{hoje}</li><h1>{T}</h1><p>texto</p>") is None, "aceitou a data de hoje do cabeçalho")
 ve(dc(f"<h1>{T}</h1><em>Data de Publicação: quarta-feira, 30 de dezembro de 2026</em>") == "30/12/2026", "não leu data por extenso")
 ve(c.generico("Portal da Prefeitura de Belo Horizonte", "Belo Horizonte") and not c.generico(T, "Belo Horizonte"), "título genérico")
-ve(c.limpa("JordÃ£o") == "Jordão", "acento quebrado")
+ve(c.limpa("JordÃ£o") == "Jordão" and c.limpa("OPERAÇÃO VERÃO") == "OPERAÇÃO VERÃO", "acento quebrado")
 
 cid = json.loads((R / "dados/cidades.json").read_text())
 ve(len(cid) == 53 and sum(x["capital"] for x in cid) == 27, "a lista não tem 53 cidades com 27 capitais")
@@ -43,7 +43,7 @@ for p in paginas:
 for n in json.loads((R / "dados/noticias.json").read_text()):
     q = datetime.fromisoformat(n["data"])
     ve(q <= AG + timedelta(hours=15), f'notícia no futuro: {n["cidade"]} {n["titulo"][:50]}')
-    ve("Ã" not in n["titulo"], f'acento quebrado: {n["titulo"][:60]}')
+    ve(not re.search("Ã[\u0080-\u00bf\u2010-\u203a]", n["titulo"]), f'acento quebrado: {n["titulo"][:60]}')
 ve(com >= 20, f"só {com} cidades com notícia: a varredura falhou?")
 t = json.loads((R / "dados/tempo.json").read_text())
 ve(AG - datetime.fromisoformat(t["lido"]) < timedelta(hours=12), "previsão do tempo com mais de 12 horas")

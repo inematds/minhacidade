@@ -1,5 +1,18 @@
 [
  {
+  "uf": "MA",
+  "cidade": "Barreirinhas",
+  "titulo": "Secretaria municipal de segurança cidadã",
+  "resumo": "",
+  "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-seguranca-cidada",
+  "data": "2027-01-01T04:04-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "vista": true,
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
   "uf": "AC",
   "cidade": "Cruzeiro do Sul",
   "titulo": "Janeiro Branco reforça a importância do cuidado com a saúde mental",
@@ -298,6 +311,18 @@
   "acao": true,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RS",
+  "cidade": "Porto Alegre",
+  "titulo": "Previsão de pautas: sexta-feira, 1º de janeiro",
+  "resumo": "PLANTÃO DO FERIADO - Os órgãos municipais que desempenham serviços essenciais na Capital atuam em regime de plantão nesta sexta-feira, 1º, feriado de Réveillon. Saiba mais.",
+  "url": "https://prefeitura.poa.br/gcs/noticias/previsao-de-pautas-sexta-feira-1o-de-janeiro",
+  "data": "2026-12-31T14:10-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
  },
  {
   "uf": "AL",
@@ -1092,6 +1117,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Macapá tem festa na hora da virada: primeira noite de programação da Prefeitura de Macapá embala o público na Jacy Barata",
+  "resumo": "A programação “Fim de ano no meio do mundo: Macapá tem festa na hora da virada!” começou movimentada nesta quarta-feira, 30, na Praça Jacy Barata, com apresentações de artistas nacionais e locais.",
+  "url": "https://agencia.macapa.ap.gov.br/macapa-tem-festa-na-hora-da-virada-primeira-noite-de-programacao-da-prefeitura-de-macapa-embala-o-publico-na-jacy-barata/",
+  "data": "2026-12-31T10:34-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
   "uf": "PB",
   "cidade": "Campina Grande",
   "titulo": "Assistência Social da Prefeitura de Campina Grande conquista o Selo FNAS 2026 e consolida compromisso com gestão responsável",
@@ -1102,6 +1139,18 @@
   "acao": false,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Prefeitura de Macapá entrega Praça do Coco com 36 quiosques revitalizados",
+  "resumo": "A Prefeitura de Macapá entregou, nesta quarta-feira, 30, a Praça do Coco revitalizada, um dos principais pontos turísticos da capital.",
+  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-entrega-praca-do-coco-com-36-quiosques-revitalizados/",
+  "data": "2026-12-31T10:33-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
  },
  {
   "uf": "PB",
@@ -1248,6 +1297,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Prefeitura de Macapá reforça serviços e segurança na Praça Jacy Barata durante o Réveillon",
+  "resumo": "A Prefeitura de Macapá preparou uma grande operação integrada de serviços e segurança para garantir que a população possa aproveitar com tranquilidade, conforto e leveza as quatro noites de festa do Fim de Ano no Meio do Mundo que iniciou nesta quarta-feira…",
+  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-reforca-servicos-e-seguranca-na-praca-jacy-barata-durante-o-reveillon/",
+  "data": "2026-12-31T09:25-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
   "uf": "RS",
   "cidade": "Porto Alegre",
   "titulo": "Equipes da prefeitura realizam 25.315 ações de manejo e poda preventiva neste ano",
@@ -1306,6 +1367,18 @@
   "acao": false,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Empreendedorismo ganha força com programação de fim de ano da Prefeitura de Macapá",
+  "resumo": "Iniciou nesta quarta-feira, 30, a programação de fim de ano promovida pela Prefeitura de Macapá na Praça Jacy Barata. A festa da virada reúne, ao longo de quatro dias, moradores e visitantes e, com eles, movimenta a economia da cidade.",
+  "url": "https://agencia.macapa.ap.gov.br/empreendedorismo-ganha-forca-com-programacao-de-fim-de-ano-da-prefeitura-de-macapa/",
+  "data": "2026-12-31T09:02-03:00",
+  "tema": "Emprego e cursos",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
  },
  {
   "uf": "AL",
@@ -2724,6 +2797,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Prefeitura de Macapá homologa estágio probatório de 239 professores da rede municipal",
+  "resumo": "A Prefeitura de Macapá realizou, nesta segunda-feira, 28, no auditório da Prefeitura, a cerimônia de homologação do estágio probatório de 239 professores da rede municipal de Educação.",
+  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-homologa-estagio-probatorio-de-239-professores-da-rede-municipal/",
+  "data": "2026-12-28T19:32-03:00",
+  "tema": "Educação",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
   "uf": "SP",
   "cidade": "Campos do Jordão",
   "titulo": "Site oficial do município sofre ataque hacker",
@@ -2844,6 +2929,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "RR",
+  "cidade": "Boa Vista",
+  "titulo": "OPERAÇÃO VERÃO - SMTRAN e Guarda Municipal reforçam fiscalização nos balneários de Boa Vista",
+  "resumo": "Ação busca garantir a segurança dos frequentadores, prevenir acidentes e coibir irregularidades durante o período de maior movimento nas praias",
+  "url": "https://boavista.rr.gov.br/noticias/2026/12/operacao-verao-smtran-e-guarda-municipal-reforcam-fiscalizacao-nos-balnearios-de-boa-vista",
+  "data": "2026-12-28T12:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
   "uf": "AC",
   "cidade": "Cruzeiro do Sul",
   "titulo": "Cruzeiro do Sul terá queima de fogos de 15 minutos na Praça Orleir Cameli e nas sete vilas na virada do ano",
@@ -2914,5 +3011,41 @@
   "acao": false,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Prefeitura de Macapá celebra o espírito natalino e fortalece o empreendedorismo local no Feirão do Empreendedor no São José",
+  "resumo": "O espírito natalino, a cultura e o empreendedorismo local se encontraram neste sábado, 26, no Residencial São José.",
+  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-celebra-o-espirito-natalino-e-fortalece-o-empreendedorismo-local-no-feirao-do-empreendedor-no-sao-jose/",
+  "data": "2026-12-26T23:33-03:00",
+  "tema": "Emprego e cursos",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Prefeitura de Macapá apoia comemoração dos 55 anos do Banco da Amizade",
+  "resumo": "Neste sábado, 26, a Prefeitura de Macapá, por meio da Fundação Municipal de Cultura (Fumcult), prestou apoio estrutural e institucional à comemoração dos 55 anos do Banco da Amizade, realizada no bairro Laguinho, na Zona Norte da capital.",
+  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-apoia-comemoracao-dos-55-anos-do-banco-da-amizade/",
+  "data": "2026-12-26T18:17-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
+ },
+ {
+  "uf": "AP",
+  "cidade": "Macapá",
+  "titulo": "Macapá tem festa na hora da virada! Prefeitura anuncia quatro dias de shows com atrações nacionais",
+  "resumo": "Macapá vai receber 2027 com quatro dias de festa, música e atrações para diferentes públicos. A Prefeitura anunciou, nesta quinta-feira, 24, a programação do Réveillon, que será realizado na Praça Jacy Barata, reunindo artistas locais, regionais e nacionais.",
+  "url": "https://agencia.macapa.ap.gov.br/macapa-tem-festa-na-hora-da-virada-prefeitura-anuncia-quatro-dias-de-shows-com-atracoes-nacionais/",
+  "data": "2026-12-25T12:48-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:04-03:00"
  }
 ]
