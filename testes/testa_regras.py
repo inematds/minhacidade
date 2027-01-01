@@ -29,6 +29,11 @@ except ValueError:
 
 assert nacional.grave("Porto Alegre decreta situação de emergência após temporal")
 assert not nacional.grave("Governo anuncia R$ 100 milhões para combate a queimadas no Pará")
+assert nacional.grave("Parte de Porto Alegre pode passar virada do ano sem água e luz")
+assert nacional.serve("Dívidas do MEI serão perdoadas automaticamente a partir desta sexta")
+assert nacional.serve("Sul do país terá maiores volumes de chuva até 4 de janeiro")
+for t in ("Corridas de rua marcam a virada do ano e inspiram metas para 2027", "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha"):
+    assert not nacional.serve(t) and not nacional.grave(t), t
 item = lambda s, t: f"<item><title>{t}</title><link>https://agenciabrasil.ebc.com.br/{s}/noticia/x-{len(t)}</link><pubDate>Thu, 31 Dec 2026 10:00:00 -0300</pubDate></item>"
 ns = nacional.le_feed(f"<rss><channel>{item('esportes', 'Time vence a final')}{item('internacional', 'Terremoto deixa mortos no exterior')}{item('economia', 'Dívidas do MEI')}</channel></rss>".encode())
 assert [n["secao"] for n in ns] == ["internacional", "economia"]

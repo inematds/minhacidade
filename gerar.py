@@ -6,6 +6,10 @@ from datetime import datetime, timedelta, timezone
 from html import escape as E
 from pathlib import Path
 from urllib.parse import quote
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "coleta"))
+import nacional
 
 R = Path(__file__).resolve().parent
 BRT = timezone(timedelta(hours=-3))
@@ -135,7 +139,7 @@ def cx(c):
 def mapa_svg():
     br = MAPA["brasil"]
     esp = "".join(f'<path class="esp" d="{br}" transform="translate({i * .8:g} {i * 2})"/>' for i in range(9, 0, -3))
-    ufs = "".join(f'<a href="#uf-{u}" data-uf="{u}" data-nome="{E(m["nome"])}" aria-label="{E(m["nome"])}"><path class="uf" d="{m["d"]}"/></a>' for u, m in MAPA["ufs"].items())
+    ufs = "".join(f'<a href="cidades/#uf-{u}" data-uf="{u}" data-nome="{E(m["nome"])}" aria-label="{E(m["nome"])}"><path class="uf" d="{m["d"]}"/></a>' for u, m in MAPA["ufs"].items())
     pts = "".join('<circle class="pt{}" cx="{}" cy="{}" r="{}"/>'.format("" if c["capital"] else " t", *cx(c), 8 if c["capital"] else 6.5) for c in CID)
     return (f'<svg viewBox="0 0 {MAPA["largura"]} {MAPA["altura"] + 20}" role="group" aria-label="Mapa do Brasil dourado. Escolha um estado para ver as cidades."><defs>{OURO}</defs>'
             f'{esp}<path d="{br}" fill="url(#ouro)"/>{ufs}{pts}</svg>')
@@ -272,12 +276,12 @@ def alertas_pais():
 def brasil_html():
     """Os graves primeiro, depois o mais novo. Curto de propósito."""
     recentes = [n for n in NAC if dt(n["data"]) >= AGORA - timedelta(hours=48)]
-    graves = [n for n in recentes if n["grave"]][:4]
-    lista = graves + [n for n in recentes if not n["grave"]][:5 - len(graves)]
+    graves = [n for n in recentes if nacional.grave(n["titulo"])][:4]
+    lista = graves + [n for n in recentes if n not in graves and not nacional.grave(n["titulo"]) and nacional.serve(n["titulo"])][:5 - len(graves)]
     if not lista:
         return ""
-    li = "".join(f'<li><div><span class="onde">{"Urgente" if n["grave"] else "Brasil"}</span>{dia_curto(dt(n["data"]).date())}</div><div><h3>{link(n)}</h3><span class="mut peq">Agência Brasil</span></div></li>' for n in lista)
-    return f'<section class="w" id="brasil"><h2>No Brasil</h2><p class="mut">O que interessa a todo mundo: primeiro tragédias e emergências, depois o mais recente.</p><ul class="avisa">{li}</ul></section>'
+    li = "".join(f'<li><div><span class="onde">{"Urgente" if n in graves else "Brasil"}</span>{dia_curto(dt(n["data"]).date())}</div><div><h3>{link(n)}</h3><span class="mut peq">Agência Brasil</span></div></li>' for n in lista)
+    return f'<section class="w" id="brasil"><h2>No Brasil</h2><p class="mut">O que interessa a todo mundo: tragédias e emergências, e o que mexe com a vida de quase todo mundo.</p><ul class="avisa">{li}</ul></section>'
 
 
 def busca_lista():
@@ -320,7 +324,8 @@ def apoio(com):
     linhas = "".join(f'<tr><td><a href="../{c["rota"]}">{E(c["nome"])}</a> ({c["uf"]})</td><td>{len(c["not"]) or "nenhuma"}</td><td>{dia_curto(dt(c["not"][0]["data"]).date()) if c["not"] else "sem notícia recente lida"}</td></tr>' for c in CID)
     corpo = f"""<article class="w texto"><h1>Como o minhacidade funciona</h1>
 <p>Toda manhã um programa visita o site oficial de cada prefeitura do piloto, lê as notícias novas e monta uma página por cidade. Ninguém reescreve o que a prefeitura disse.</p>
-<h2>O que entra</h2><p>Só notícia do site oficial, com data dos últimos {JANELA} dias. Mostramos o título, um trecho curto e o link para ler tudo na prefeitura. Não copiamos o texto inteiro nem as fotos.</p>
+<h2>A capa</h2><p>Na capa ficam só o tempo perigoso apontado pelo INMET e até 5 notícias da Agência Brasil: emergências e o que mexe com a vida de quase todo mundo. A escolha e o aviso de “Urgente” são automáticos, por palavras do título, e podem errar.</p>
+<h2>O que entra nas cidades</h2><p>Só notícia do site oficial, com data dos últimos {JANELA} dias. Mostramos o título, um trecho curto e o link para ler tudo na prefeitura. Não copiamos o texto inteiro nem as fotos.</p>
 <h2>O que é “Pede a sua atenção”</h2><p>São as notícias cujo título fala em prazo, inscrição, vacina, interdição ou mudança de horário. A escolha é automática, por palavras, e pode errar.</p>
 <h2>De quem é a informação</h2><p>A notícia é a versão da prefeitura, sem ouvir o outro lado. Para apuração independente, procure também os jornais da sua cidade.</p>
 <h2>E a previsão do tempo</h2><p>Os números vêm do Open-Meteo e os avisos de tempo severo vêm do INMET. Em emergência, siga a Defesa Civil: telefone 199.</p>

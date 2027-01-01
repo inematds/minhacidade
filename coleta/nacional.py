@@ -16,11 +16,19 @@ HORAS = 72
 FORA = {"esportes", "internacional"}     # só entram se forem graves
 GRAVE = re.compile(
     r"trag[eé]dia|desastre|mortos\b|mortes\b|v[ií]timas|desaparecid|enchente|inunda[cç]|alagament|desliza|temporal|temporais|ciclone|"
-    r"tornado|inc[eê]ndio|explos[aã]o|desaba|rompimento|queda de (avi[aã]o|aeronave|ponte|helic)|naufr[aá]gio|situa[cç][aã]o de emerg|calamidade|surto|epidemia", re.I)
+    r"tornado|inc[eê]ndio|explos[aã]o|desaba|rompimento|queda de (avi[aã]o|aeronave|ponte|helic)|naufr[aá]gio|situa[cç][aã]o de emerg|calamidade|surto|epidemia|sem ([aá]gua|luz|energia)|apag[aã]o", re.I)
+# Fora das emergências, só entra o que mexe com a vida de quase todo mundo. Sem nada assim, a lista fica curta.
+SERVE = re.compile(
+    r"benef[ií]cio|biometria|sal[aá]rio|\bINSS\b|aposentad|imposto|d[ií]vidas?\b|\bMEI\b|\bFGTS\b|\bPIS\b|\bpix\b|infla[cç]|juros|"
+    r"pre[cç]os?\b|combust[ií]ve|conta de luz|tarifa|vacina|anvisa|elei[cç][aã]o|elei[cç][oõ]es|bolsa fam|\benem\b|feriado|volumes de chuva|onda de calor|frente fria", re.I)
 
 
 def grave(titulo):
     return bool(GRAVE.search(titulo))
+
+
+def serve(titulo):
+    return bool(SERVE.search(titulo))
 
 
 def le_feed(xml):
