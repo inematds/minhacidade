@@ -1,8 +1,38 @@
 # minhacidade
 
-Um lugar para o cidadão achar o que importa da cidade dele, sem procurar em vários. A capa traz só o destaque do país (tragédias, emergências, tempo perigoso); cada cidade tem os avisos da prefeitura, o tempo, os telefones e onde reclamar. Edição nova toda manhã.
+[![minhacidade: a prefeitura avisou, você ficou sabendo?](guia/assets/banner.jpg)](https://inematds.github.io/minhacidade/guia/)
 
-**No ar:** https://minhacidade.inema.club/
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
+
+O minhacidade é um site gratuito para quem quer saber o que acontece na própria cidade sem garimpar no site da prefeitura. Toda manhã ele lê as notícias oficiais e separa em três lugares: a capa, curta, com o que interessa ao país inteiro; a página da sua cidade, com os avisos e a previsão do tempo; e os telefones e canais para reclamar. É um piloto com 53 cidades. Para usar, basta um navegador.
+
+**Abrir o site:** https://minhacidade.inema.club/
+
+## 📖 Guia de uso
+
+Como achar a sua cidade, o que cada página mostra e um modelo de reclamação para copiar: **https://inematds.github.io/minhacidade/guia/**
+
+## Quanto custa
+
+Nada. Não há cadastro, plano pago nem programa para instalar. As notícias não passam por IA, então também não há cota nem cobrança por uso.
+
+## Em preparação
+
+Nada desta lista funciona hoje: mensagem do morador por Telegram ou WhatsApp, notícias da comunidade, avisos da Defesa Civil de cada município (hoje só o INMET) e busca em sites de reclamação. Detalhes em `PLANO.md`.
+
+## As três visões
+
+| Visão | Situação |
+|---|---|
+| Roadmap | o [guia](https://inematds.github.io/minhacidade/guia/) |
+| Playbook | falta: ainda não há o manual para montar do zero |
+| Kit | este repositório, com o leitor, o gerador do site e os testes |
+
+---
+
+# Parte técnica
 
 Piloto com 53 cidades: as 27 capitais e uma cidade turística de cada estado (o DF só tem Brasília). A lista está em `dados/cidades.json`.
 
