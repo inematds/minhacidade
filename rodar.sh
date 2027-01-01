@@ -7,6 +7,9 @@ falhou() { ~/projetos/wifi/scripts/avisa-v3.sh "🚨 minhacidade: a edição de 
 git pull -q --rebase --autostash origin main || falhou "atualizar o repositório"
 timeout 300 python3 coleta/coletar.py || falhou "ler as prefeituras"
 timeout 120 python3 coleta/tempo.py || { sleep 60; timeout 120 python3 coleta/tempo.py; } || falhou "previsão do tempo"
+python3 testes/testa_regras.py || falhou "regras do filtro"
+# a fonte nacional fora do ar não segura a edição das cidades
+timeout 90 python3 coleta/nacional.py || echo "Agência Brasil não respondeu; a capa usa o que já tinha"
 python3 gerar.py || falhou "montar as páginas"
 python3 testes/conferir.py || falhou "conferência"
 [ "${1:-}" = "--sem-publicar" ] && exit 0

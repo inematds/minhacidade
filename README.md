@@ -1,6 +1,6 @@
 # minhacidade
 
-O que a prefeitura da sua cidade avisou hoje, e o tempo que vai fazer, numa página só. Edição nova toda manhã.
+Um lugar para o cidadão achar o que importa da cidade dele, sem procurar em vários. A capa traz só o destaque do país (tragédias, emergências, tempo perigoso); cada cidade tem os avisos da prefeitura, o tempo, os telefones e onde reclamar. Edição nova toda manhã.
 
 **No ar:** https://inematds.github.io/minhacidade/ (depois: `minhacidade.inema.club`)
 
@@ -10,9 +10,9 @@ Piloto com 53 cidades: as 27 capitais e uma cidade turística de cada estado (o 
 
 1. ⚙️ **Varrer as prefeituras** — `python3 coleta/coletar.py`. Abre o site oficial de cada cidade (feed, se houver; senão a lista de notícias), respeita o `robots.txt` e guarda título, trecho, data e link em `dados/noticias.json`. Sem data confiável, a notícia não entra; em site que nunca mostra a data, vale o dia em que ela apareceu, da segunda leitura em diante.
 2. ⚙️ **Ler o tempo** — `python3 coleta/tempo.py`. Previsão de 7 dias (Open-Meteo) e avisos de tempo severo (INMET) em `dados/tempo.json`.
-3. ⚙️ **Montar as páginas** — `python3 gerar.py`. Capa com o mapa, uma página e um RSS por cidade, "Como funciona" e "Para prefeituras".
+3. ⚙️ **Ler o país** — `python3 coleta/nacional.py`. Feed da Agência Brasil em `dados/nacional.json`; "grave" é decidido por palavras do título. Depois `python3 gerar.py` monta a capa curta com o mapa, a lista de cidades, uma página e um RSS por cidade, "Como funciona" e "Para prefeituras".
 4. ⚙️ **Conferir** — `python3 testes/conferir.py`. Links, datas, títulos e número mínimo de cidades. Se falhar, nada é publicado.
-5. ⚙️ **Publicar** — `./rodar.sh` faz os passos 1 a 4 e dá commit e push; o GitHub Pages põe no ar. Ensaio: `./rodar.sh --sem-publicar`.
+5. ⚙️ **Publicar** — `./rodar.sh` testa as regras (`testes/testa_regras.py`), faz os passos 1 a 4 e dá commit e push; o GitHub Pages põe no ar. Ensaio: `./rodar.sh --sem-publicar`.
 6. 🧠 **Trocar cidade ou fonte** — editar `dados/cidades.json`. O campo `fontes` aponta a página de notícias quando o leitor não a acha sozinho.
 
 Não usa IA: nada é reescrito, então não há gasto de cota nem risco de a IA mudar o que a prefeitura disse.
@@ -23,6 +23,8 @@ Não usa IA: nada é reescrito, então não há gasto de cota nem risco de a IA 
 - A notícia é a versão da prefeitura. Não copiamos fotos nem o texto inteiro.
 - "Pede a sua atenção" é escolhido por palavras do título e pode errar.
 - Envio de notícia por e-mail da prefeitura: planejado, não está no ar.
+- Mensagens do cidadão: o filtro e o anonimato estão em `recebe/filtro.py`, mas nenhum canal está ligado. Plano em `PLANO.md`.
+- "Urgente" na capa é escolhido por palavras do título e pode errar.
 
 ## Precisa de
 

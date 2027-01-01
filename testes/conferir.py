@@ -28,7 +28,7 @@ ve(c.limpa("JordÃ£o") == "Jordão" and c.limpa("OPERAÇÃO VERÃO") == "OPERA�
 cid = json.loads((R / "dados/cidades.json").read_text())
 ve(len(cid) == 53 and sum(x["capital"] for x in cid) == 27, "a lista não tem 53 cidades com 27 capitais")
 paginas = [p for p in R.rglob("index.html") if "correio" not in p.parts and "guia" not in p.parts]
-ve(len(paginas) == 56, f"esperava 56 páginas, há {len(paginas)}")
+ve(len(paginas) == 57, f"esperava 57 páginas, há {len(paginas)}")
 com = 0
 for p in paginas:
     d = html.fromstring(p.read_text())

@@ -24,6 +24,7 @@ def le(n, padrao=None):
     return json.loads(p.read_text()) if p.exists() else padrao
 
 
+NAC = le("nacional.json", [])
 CID, NOT, SIT, TMP, MAPA = le("cidades.json"), le("noticias.json", []), le("situacao.json", {}), le("tempo.json"), le("mapa.json")
 V = str(int(AGORA.timestamp()))
 
@@ -106,13 +107,13 @@ def pagina(raiz, titulo, desc, corpo, caminho, extra="", attrs=""):
 <a class="pula" href="#conteudo">Ir para o conteúdo</a>
 <header class="topo"><div class="w">
 <a class="marca" href="{raiz or './'}">{SIMBOLO}minhacidade</a>
-<nav aria-label="Principal"><a href="{raiz}#cidades">Cidades</a><a href="{raiz}como-funciona/">Como funciona</a><a href="{raiz}prefeituras/">Para prefeituras</a><a href="https://inema.club">INEMA.CLUB</a><button class="tema" type="button">Tema claro</button></nav>
+<nav aria-label="Principal"><a href="{raiz}cidades/">Cidades</a><a href="{raiz}como-funciona/">Como funciona</a><a href="{raiz}prefeituras/">Para prefeituras</a><a href="https://inema.club">INEMA.CLUB</a><button class="tema" type="button">Tema claro</button></nav>
 </div></header>
 <main id="conteudo">
 {corpo}
 </main>
 <footer><div class="w">
-<p>As notícias são das prefeituras: aqui ficam o título, um trecho e o link para a página oficial. É a versão da prefeitura, não uma apuração independente. Previsão do tempo: <a href="https://open-meteo.com/">Open-Meteo</a>. Avisos de tempo severo: <a href="https://alertas2.inmet.gov.br/">INMET</a>.</p>
+<p>As notícias das cidades são das prefeituras e as nacionais são da <a href="https://agenciabrasil.ebc.com.br/">Agência Brasil</a>: aqui ficam o título e o link para a fonte. A notícia da prefeitura é a versão dela, não uma apuração independente. Previsão do tempo: <a href="https://open-meteo.com/">Open-Meteo</a>. Avisos de tempo severo: <a href="https://alertas2.inmet.gov.br/">INMET</a>.</p>
 <p>O minhacidade é um projeto aberto e gratuito do <a href="https://inema.club">INEMA.CLUB</a>, sem vínculo com nenhuma prefeitura.</p>
 </div></footer>
 <script src="{raiz}assets/app.js?v={V}"></script>
@@ -165,7 +166,7 @@ def main():
     corte = AGORA - timedelta(days=JANELA)
     por = {}
     for n in NOT:
-        if dt(n["data"]) >= corte and n["url"].startswith(("http://", "https://")):
+        if dt(n["data"]) >= corte and n["url"].startswith(("http://", "https://")) and "/secretarias/" not in n["url"]:
             por.setdefault((n["uf"], n["cidade"]), []).append(n)
     for c in CID:
         c["rota"] = f'{c["uf"].lower()}/{c["slug"]}/'
@@ -179,7 +180,7 @@ def main():
     capa(com)
     apoio(com)
     grava("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
-        f"<url><loc>{URL}{r}</loc><lastmod>{HOJE}</lastmod></url>" for r in ["", "como-funciona/", "prefeituras/"] + [c["rota"] for c in CID]) + "</urlset>")
+        f"<url><loc>{URL}{r}</loc><lastmod>{HOJE}</lastmod></url>" for r in ["", "cidades/", "como-funciona/", "prefeituras/"] + [c["rota"] for c in CID]) + "</urlset>")
     grava("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {URL}sitemap.xml\n")
     grava(".nojekyll", "")
     print(f"{len(CID)} páginas de cidade · {len(com)} com notícia dos últimos {JANELA} dias · edição de {AGORA:%d/%m/%Y %H:%M}")
@@ -242,6 +243,7 @@ def cidade(c, ok_tempo):
 <section class="w col"><div>{bloco_acao}{noticias}</div>
 <aside><div><h2>Próximos 7 dias</h2><table class="sem"><caption class="mut peq" style="text-align:left;padding-bottom:8px">Chance de chuva, máxima e mínima</caption><tbody>{sem}</tbody></table></div>
 <div><h2>Telefones</h2><ul class="tel"><li><a href="tel:190">Polícia Militar <b>190</b></a></li><li><a href="tel:192">SAMU <b>192</b></a></li><li><a href="tel:193">Bombeiros <b>193</b></a></li><li><a href="tel:199">Defesa Civil <b>199</b></a></li></ul></div>
+<div><h2>Reclamar</h2><p class="mut peq">Canais fora do minhacidade.</p><p><a href="https://falabr.cgu.gov.br/" target="_blank" rel="noopener">Fala.BR (ouvidorias públicas)</a></p><p><a href="https://www.consumidor.gov.br/" target="_blank" rel="noopener">Consumidor.gov.br (empresas)</a></p><p><a href="https://www.reclameaqui.com.br/" target="_blank" rel="noopener">Reclame Aqui (empresas)</a></p></div>
 <div><h2>Mais</h2><p><a href="{site}" target="_blank" rel="noopener">Site da prefeitura</a></p><p><a href="{zap}" target="_blank" rel="noopener">Enviar esta página no WhatsApp</a></p><p><a href="feed.xml">Receber por RSS</a></p>{"".join(f'<p><a href="../../{o["rota"]}">Ver {E(o["nome"])}</a></p>' for o in outras)}</div></aside></section>"""
     desc = f'Notícias da prefeitura de {c["nome"]} ({c["uf"]}) e previsão do tempo, atualizadas toda manhã.'
     grava(c["rota"] + "index.html", pagina("../../", f'{c["nome"]} ({c["uf"]}): notícias da prefeitura e tempo hoje', desc, corpo, c["rota"],
@@ -250,17 +252,57 @@ def cidade(c, ok_tempo):
     grava(c["rota"] + "feed.xml", f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>minhacidade: {E(c["nome"])}</title><link>{URL}{c["rota"]}</link><description>{E(desc)}</description><language>pt-br</language>{itens}</channel></rss>')
 
 
+def alertas_pais():
+    """Só o que é perigo de verdade, um bloco por tipo de evento, com as cidades atingidas."""
+    ev = {}
+    for c in CID:
+        for a in c["t"]["avisos"]:
+            g = GRAU.get(a["sev"].lower(), 3)
+            if g > 1 or a["fim"][:10] < HOJE.isoformat():
+                continue
+            x = ev.setdefault((g, a["o"]), {"sev": a["sev"], "cid": {}})
+            x["cid"][c["rota"]] = f'{c["nome"]} ({c["uf"]})'
+    if not ev:
+        return ""
+    li = "".join(f'<li><h3>{E(o)} <span class="mut">({E(x["sev"].lower())})</span></h3><span class="peq">' + ", ".join(f'<a href="{r}">{E(n)}</a>' for r, n in x["cid"].items()) + "</span></li>"
+                 for (g, o), x in sorted(ev.items()))
+    return f'<div class="al">{ico("alerta")}<div><p class="sora" style="margin:0"><b>Tempo perigoso hoje, segundo o INMET</b></p><ul>{li}</ul></div></div>'
+
+
+def brasil_html():
+    """Os graves primeiro, depois o mais novo. Curto de propósito."""
+    recentes = [n for n in NAC if dt(n["data"]) >= AGORA - timedelta(hours=48)]
+    graves = [n for n in recentes if n["grave"]][:4]
+    lista = graves + [n for n in recentes if not n["grave"]][:5 - len(graves)]
+    if not lista:
+        return ""
+    li = "".join(f'<li><div><span class="onde">{"Urgente" if n["grave"] else "Brasil"}</span>{dia_curto(dt(n["data"]).date())}</div><div><h3>{link(n)}</h3><span class="mut peq">Agência Brasil</span></div></li>' for n in lista)
+    return f'<section class="w" id="brasil"><h2>No Brasil</h2><p class="mut">O que interessa a todo mundo: primeiro tragédias e emergências, depois o mais recente.</p><ul class="avisa">{li}</ul></section>'
+
+
+def busca_lista():
+    return [{"n": c["nome"], "e": c["estado"], "u": c["uf"], "l": c["rota"], "t": f'{c["t"]["dias"][0]["max"]}° / {c["t"]["dias"][0]["min"]}°'} for c in CID]
+
+
 def capa(com):
-    lista = [{"n": c["nome"], "e": c["estado"], "u": c["uf"], "l": c["rota"], "t": f'{c["t"]["dias"][0]["max"]}° / {c["t"]["dias"][0]["min"]}°'} for c in CID]
-    avis = [c for c in CID if any(a["fim"][:10] >= HOJE.isoformat() for a in c["t"]["avisos"])]
-    quente, chuva = max(CID, key=lambda c: c["t"]["dias"][0]["max"]), max(CID, key=lambda c: c["t"]["dias"][0]["mm"])
-    # uma notícia por cidade, as que pedem ação, mais novas primeiro
-    dest, vistos = [], set()
-    for n in sorted((n for c in com for n in c["not"] if n["acao"]), key=lambda n: n["data"], reverse=True):
-        if n["cidade"] not in vistos:
-            vistos.add(n["cidade"]); dest.append(n)
-    rota = {(c["uf"], c["nome"]): c["rota"] for c in CID}
-    destaques = "".join(f'<li><div><a class="onde" href="{rota[(n["uf"], n["cidade"])]}">{E(n["cidade"])} ({n["uf"]})</a>{data_not(n)}</div><div><h3>{link(n)}</h3><span class="mut peq">{E(n["tema"])}</span></div></li>' for n in dest[:7])
+    al = alertas_pais()
+    corpo = f"""<div class="velha" id="velha" hidden><div class="w">Esta é a edição de {dia_curto(HOJE)}. A de hoje ainda não saiu.</div></div>
+<div class="w capa"><div>
+<h1>O que acontece na sua cidade, sem procurar em dez lugares</h1>
+<p class="lead">Aqui fica só o destaque do país. Escolha a sua cidade para ver os avisos da prefeitura, o tempo e os telefones de emergência.</p>
+<div class="busca"><label for="busca">Qual é a sua cidade?</label><input id="busca" type="search" autocomplete="off" placeholder="Digite a cidade ou o estado"><ul id="achadas" hidden></ul></div>
+<p class="minha mut" id="minha"></p>
+<p><a href="cidades/">Ver as 53 cidades do piloto</a></p>
+</div>
+<div class="mapa">{mapa_svg()}<div class="ficha" id="ficha" aria-live="polite"><b>Toque num estado</b><span style="white-space:normal">O mapa mostra as 53 cidades do piloto.</span></div></div></div>
+{f'<section class="w">{al}</section>' if al else ""}
+{brasil_html()}
+<script>window.CIDADES={json.dumps(busca_lista(), ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>"""
+    grava("index.html", pagina("", "minhacidade: os destaques do dia e a sua cidade", "Destaques do Brasil, tempo perigoso e os avisos da prefeitura da sua cidade, toda manhã. Grátis.", corpo, "", attrs=f'data-edicao="{HOJE}"'))
+    todas(com)
+
+
+def todas(com):
     regs = ""
     for nome, ufs in REGIOES:
         cards = ""
@@ -268,25 +310,10 @@ def capa(com):
             for i, c in enumerate([x for x in CID if x["uf"] == uf]):
                 d = c["t"]["dias"][0]
                 txt = E(c["not"][0]["titulo"]) if c["not"] else "Sem notícia recente da prefeitura; veja o tempo."
-                cards += f'<a href="{c["rota"]}"{f" id=uf-{uf}" if i == 0 else ""}><b>{E(c["nome"])}<small>{uf}{" · capital" if c["capital"] else ""}</small></b><span class="t">{ico(ceu(d["cod"])[0])}{d["max"]}° <span class="mut">{d["min"]}°</span></span><span class="m">{txt}</span></a>'
+                cards += f'<a href="../{c["rota"]}"{f" id=uf-{uf}" if i == 0 else ""}><b>{E(c["nome"])}<small>{uf}{" · capital" if c["capital"] else ""}</small></b><span class="t">{ico(ceu(d["cod"])[0])}{d["max"]}° <span class="mut">{d["min"]}°</span></span><span class="m">{txt}</span></a>'
         regs += f'<div class="regiao"><h3>{nome}</h3><div class="cid">{cards}</div></div>'
-    corpo = f"""<div class="velha" id="velha" hidden><div class="w">Esta é a edição de {dia_curto(HOJE)}. A de hoje ainda não saiu.</div></div>
-<div class="w capa"><div>
-<h1>A prefeitura avisou. Você ficou sabendo?</h1>
-<p class="lead">Rua fechada, matrícula aberta, vacina no posto, chuva forte à tarde. Toda manhã o minhacidade junta numa página só o que a sua prefeitura publicou e o tempo do dia.</p>
-<div class="busca"><label for="busca">Qual é a sua cidade?</label><input id="busca" type="search" autocomplete="off" placeholder="Digite a cidade ou o estado"><ul id="achadas" hidden></ul></div>
-<p class="minha mut" id="minha"></p>
-</div>
-<div class="mapa">{mapa_svg()}<div class="ficha" id="ficha" aria-live="polite"><b>Toque num estado</b><span style="white-space:normal">O mapa mostra as 53 cidades do piloto.</span></div></div></div>
-<section class="faixa"><div class="w tres">
-<div><div class="num">{len(avis)} de {len(CID)}</div><p class="mut">cidades com aviso de tempo severo do INMET nesta edição{"" if TMP["avisos_ok"] else " (o INMET não respondeu agora)"}</p></div>
-<div><div class="num">{quente["t"]["dias"][0]["max"]} °C</div><p class="mut">é a máxima mais alta prevista hoje, em <a href="{quente["rota"]}">{E(quente["nome"])}</a></p></div>
-<div><div class="num">{f'{chuva["t"]["dias"][0]["mm"]:.0f}'} mm</div><p class="mut">de chuva é o maior volume previsto hoje, em <a href="{chuva["rota"]}">{E(chuva["nome"])}</a></p></div>
-</div></section>
-{f'<section class="w"><h2>Pede a atenção de quem mora lá</h2><p class="mut">Prazos, interdições e mudanças de horário que as prefeituras publicaram nos últimos dias.</p><ul class="avisa">{destaques}</ul></section>' if destaques else ""}
-<section class="w" id="cidades"><h2>As 53 cidades do piloto</h2><p class="mut">As 27 capitais e uma cidade turística de cada estado. Nesta edição, {len(com)} têm notícia dos últimos {JANELA} dias; as outras mostram a previsão do tempo.</p>{regs}</section>
-<script>window.CIDADES={json.dumps(lista, ensure_ascii=False).replace("<", chr(92) + "u003c")}</script>"""
-    grava("index.html", pagina("", "minhacidade: o que a prefeitura da sua cidade avisou hoje", "Notícias das prefeituras e previsão do tempo de 53 cidades do Brasil, atualizadas toda manhã. Grátis.", corpo, "", attrs=f'data-edicao="{HOJE}"'))
+    corpo = f"""<section class="w" id="cidades"><h1>As 53 cidades do piloto</h1><p class="mut">As 27 capitais e uma cidade turística de cada estado. Nesta edição, {len(com)} têm notícia dos últimos {JANELA} dias; as outras mostram a previsão do tempo.</p>{regs}</section>"""
+    grava("cidades/index.html", pagina("../", "minhacidade: as 53 cidades do piloto", "Escolha a sua cidade: avisos da prefeitura e previsão do tempo.", corpo, "cidades/"))
 
 
 def apoio(com):
