@@ -2,6 +2,19 @@
  {
   "uf": "MA",
   "cidade": "Barreirinhas",
+  "titulo": "Secretaria municipal de administração e finanças",
+  "resumo": "",
+  "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-administracao-e-financas",
+  "data": "2027-01-01T04:07-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "vista": true,
+  "visto": "2027-01-01T04:07-03:00"
+ },
+ {
+  "uf": "MA",
+  "cidade": "Barreirinhas",
   "titulo": "Secretaria municipal de segurança cidadã",
   "resumo": "",
   "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-seguranca-cidada",
