@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inematds.github.io/minhacidade/sitemap.xml

@@ -1,233 +1,5 @@
 [
  {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Regional Pinheirinho tem construção de trincheiras, melhorias na drenagem e ampliação de unidade de saúde",
-  "resumo": "O ano também contou com requalificação de ruas e de espaços de lazer. Em andamento, o Hospital Veterinário Municipal ficará dentro do Parque África, que também está sendo construído",
-  "url": "https://www.curitiba.pr.gov.br/noticias/regional-pinheirinho-tem-construcao-de-trincheiras-melhorias-na-drenagem-e-ampliacao-de-unidade-de-saude/86440?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Saúde",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "IPMC fortalece iniciativas para aposentados e pensionistas da Prefeitura",
-  "resumo": "Programa Vida Nova, preparação para a aposentadoria e gestão previdenciária responsável e transparente estão entre as iniciativas do Instituto em 2026",
-  "url": "https://www.curitiba.pr.gov.br/noticias/ipmc-fortalece-iniciativas-para-aposentados-e-pensionistas-da-prefeitura/86479?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Bairro Novo do Caximba chega a 60% de moradias entregues; habitação é destaque na Regional Tatuquara",
-  "resumo": "Regional também teve entregas na saúde, melhorias na infraestrutura dos bairros e novos espaços de alimentação e convivência",
-  "url": "https://www.curitiba.pr.gov.br/noticias/bairro-novo-do-caximba-chega-a-60-de-moradias-entregues-habitacao-e-destaque-na-regional-tatuquara/86443?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Assistência",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Aprev do Servidor ultrapassa R$ 111 milhões em patrimônio da previdência complementar",
-  "resumo": "Fundação é responsável pela gestão dos recursos de cerca de 8,4 mil servidores da Prefeitura de Curitiba, além de 1,2 mil trabalhadores de mais oito cidades",
-  "url": "https://www.curitiba.pr.gov.br/noticias/aprev-do-servidor-ultrapassa-r-111-milhoes-em-patrimonio-da-previdencia-complementar/86474?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Emprego e cursos",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "ICS amplia serviços digitais, fortalece programas assistenciais e intensifica ações de prevenção",
-  "resumo": "Instituto ampliou o atendimento a crianças com necessidades especiais e registrou crescimento de 26% nos exames preventivos para mulheres e de 32% em procedimentos do programa Oncovida",
-  "url": "https://www.curitiba.pr.gov.br/noticias/ics-amplia-servicos-digitais-fortalece-programas-assistenciais-e-intensifica-acoes-de-prevencao/86477?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Saúde",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Mecenato Subsidiado: a partir de 2027, pedidos de incentivo do ISS e do IPTU passam a ser feitos eletronicamente",
-  "resumo": "Artistas, coletivos e produtores culturais de todas as regiões da cidade passam a ter o mesmo acesso ao serviço, sem precisar se deslocar até a Prefeitura nem ajustar sua rotina ao horário de atendimento presencial.",
-  "url": "https://www.curitiba.pr.gov.br/noticias/mecenato-subsidiado-a-partir-de-2027-pedidos-de-incentivo-do-iss-e-do-iptu-passam-a-ser-feitos-eletronicamente/86606?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Impostos e serviços",
-  "acao": true,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Defesa Civil coordena ações de prevenção e resposta aos impactos do fenômeno El Niño",
-  "resumo": "Além dos atendimentos à população durante e depois das fortes chuvas, profissionais se concentraram na prevenção e capacitaram 2.886 pessoas de diversos segmentos",
-  "url": "https://www.curitiba.pr.gov.br/noticias/defesa-civil-coordena-acoes-de-prevencao-e-resposta-aos-impactos-do-fenomeno-el-nino/86480?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Meio ambiente",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Lei estabelece regras quando identificada situação de convivência conjugal envolvendo menores de 14 anos",
-  "resumo": "Norma foi assinada pelo prefeito de Curitiba em exercício, Tico Kuzma, no último dia de 2026 e entra em vigor em 60 dias",
-  "url": "https://www.curitiba.pr.gov.br/noticias/lei-estabelece-regras-quando-identificada-situacao-de-convivencia-conjugal-envolvendo-menores-de-14-anos/86623?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Prefeitura faz concursos públicos, contrata 1.397 profissionais e garante avanços aos servidores",
-  "resumo": "Secretaria Municipal de Gestão de Pessoal fez processos seletivos, procedimentos de carreira com ganhos para quem já é servidor e pesquisas para identificar a qualidade dos ambientes de trabalho",
-  "url": "https://www.curitiba.pr.gov.br/noticias/prefeitura-faz-concursos-publicos-contrata-1397-profissionais-e-garante-avancos-aos-servidores/86481?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Emprego e cursos",
-  "acao": true,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PR",
-  "cidade": "Curitiba",
-  "titulo": "Investimento em cultura recupera espaços históricos e fortalece a produção artística local",
-  "resumo": "Recursos contribuíram para melhorar a rede cultural da cidade e produzir e apoiar eventos que movimentam o calendário da capital paranaense o ano inteiro, como Carnaval e Natal",
-  "url": "https://www.curitiba.pr.gov.br/noticias/investimento-em-cultura-recupera-espacos-historicos-e-fortalece-a-producao-artistica-local/86395?utm_content=mldn",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Campos do JordÃ£o espera 180 mil turistas no rÃ©veillon",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3159&c=21",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Site oficial do municÃpio sofre ataque hacker",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3158&c=14",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Governo Municipal notifica Sabesp por falhas no abastecimento",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3157&c=1",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Misoprostol Onde comprar (11)91296-4874 Cytotec Original",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3155&c=3",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Campos do JordÃ£o se consolida como destino de Natal",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3154&c=21",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "NÃºcleo de MÃºsica da FLMA Ã© campeÃ£o mundial na TailÃ¢ndia",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3153&c=7",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Corrida Iluminada Ã© atraÃ§Ã£o do Natal dos Sonhos neste sÃ¡bado",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3152&c=11",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Esporte",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "Natal dos Sonhos 2026: musical \"O Melhor Presente\" entra na reta final de apresentaÃ§Ãµes",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3151&c=7",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "SP",
-  "cidade": "Campos do Jordão",
-  "titulo": "NÃºcleo de MÃºsica da FLMA busca tÃtulo internacional em competiÃ§Ã£o na TailÃ¢ndia",
-  "resumo": "Campos do JordÃ£o, a encantadora SuÃÃ§a Brasileira, Ã© um dos destinos turÃsticos mais procurados do interior de SÃ£o Paulo.",
-  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3150&c=7",
-  "data": "2027-01-01T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
   "uf": "AC",
   "cidade": "Cruzeiro do Sul",
   "titulo": "Janeiro Branco reforça a importância do cuidado com a saúde mental",
@@ -237,7 +9,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -249,19 +21,127 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Santarém fortalece organização da rede municipal com novo Regimento Escolar",
-  "resumo": "Documento reúne diretrizes para o funcionamento das unidades escolares, contemplando aspectos administrativos, pedagógicos e disciplinares da comunidade escolar.",
-  "url": "https://santarem.pa.gov.br/noticias/educacao/santarem-fortalece-organizacao-da-rede-municipal-com-novo-regimento-escolar-3zlgql",
-  "data": "2026-12-31T23:19-03:00",
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Ivete Sangalo embala chegada de 2027 e mantém tradição no Festival Virada Salvador",
+  "resumo": "Apresentação contou com espetáculo pirotécnico de 12 minutos; cantora comandou mais uma vez a chegada do Ano Novo",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/ivete-sangalo-embala-chegada-de-2027-e-mantem-tradicao-no-festival",
+  "data": "2027-01-01T01:13-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Brasília celebra a chegada de 2027 com shows e espetáculo de fogos na Esplanada",
+  "resumo": "Festa reuniu uma multidão, contou com show de Léo Santana e presença da governadora Celina Leão, além de esquema especial de segurança",
+  "url": "https://agenciabrasilia.df.gov.br/w/brasilia-celebra-a-chegada-de-2027-com-shows-e-espetaculo-de-fogos-na-esplanada?redirect=%2Fnoticias%2F",
+  "data": "2027-01-01T01:08-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Matheus & Kauan embalam últimas horas de 2026 com sucessos do sertanejo no Festival Virada Salvador",
+  "resumo": "Velhos conhecidos do público do festival, irmãos goianos retornaram à Arena O Canto da Cidade um ano após a última participação no evento",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/matheus-kauan-embalam-ultimas-horas-de-2026-com-sucessos-do-sertanejo",
+  "data": "2026-12-31T22:57-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Com 21 leitos, estrutura de saúde do Festival Virada Salvador tem capacidade para atender casos de baixa e alta gravidade",
+  "resumo": "Mais de 96% dos casos que chegam ao módulo são resolvidos no próprio local, sem necessidade de transferência para outras unidades de saúde",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/com-21-leitos-estrutura-de-saude-do-festival-virada-salvador-tem",
+  "data": "2026-12-31T22:37-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Bruno Reis projeta 2027 com grandes entregas e novos investimentos para Salvador: “Certamente será um ano especial”",
+  "resumo": "Entre as entregas previstas estão a Arena Multiuso, o Centro de Comando de Operações (CCO), a Escola de Música Letieres Leite e uma unidade escolar voltada ao atendimento de crianças com Transtorno…",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/bruno-reis-projeta-2027-com-grandes-entregas-e-novos-investimentos",
+  "data": "2026-12-31T22:02-03:00",
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Bruno Reis celebra sucesso do Festival Virada com 170 mil pessoas no 1º dia e aponta fechamento de 2026 com contas no azul",
+  "resumo": "Prefeitura realizou melhorias imediatas no acesso ao evento após monitorar o fluxo da estreia na Arena O Canto da Cidade, na Boca do Rio",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/bruno-reis-celebra-sucesso-do-festival-virada-com-170-mil-pessoas-no",
+  "data": "2026-12-31T21:44-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Parangolé abre segundo dia do Festival Virada Salvador nesta quinta-feira (31)",
+  "resumo": "As músicas integram o repertório recente da banda, que também preparou surpresas para a apresentação desta noite",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/parangole-abre-segundo-dia-do-festival-virada-salvador-nesta-quarta",
+  "data": "2026-12-31T21:29-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Trabalhadora ambulante rasga elogios à Prefeitura no Festival Virada Salvador; veja vídeo",
+  "resumo": "Município oferece estrutura com kit higiene, transporte gratuito, alimentação gratuita nos Restaurantes Populares e outros benefícios",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/trabalhadora-ambulante-rasga-elogios-a-prefeitura-no-festival-virada",
+  "data": "2026-12-31T21:10-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Festival Virada Salvador tem mais de 1,4 mil projetores e equipe de prontidão para cuidar da iluminação",
+  "resumo": "Profissionais verificam possíveis pontos apagados, furto de energia, riscos de descarga elétrica e necessidade de reforço",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/festival-virada-salvador-tem-mais-de-14-mil-projetores-e-equipe-de",
+  "data": "2026-12-31T21:01-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Festival Virada Salvador tem mais de 90% de aprovação em todos os quesitos avaliados pela Ouvidoria",
+  "resumo": "Espaços de lazer e convivência alcançaram 100% de avaliações positivas, enquanto as atrações musicais lideraram em percentual de excelência",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/festival-virada-salvador-tem-mais-de-90-de-aprovacao-em-todos-os",
+  "data": "2026-12-31T20:51-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -273,7 +153,19 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "BA",
+  "cidade": "Salvador",
+  "titulo": "Festival Virada Salvador dispõe de estrutura com atendimento especializado a mulheres vítima de violência",
+  "resumo": "Na Arena O Canto da Cidade, há a Sala Lilás e o posto avançado do Centro de Atenção à Mulher, espaços destinados ao acolhimento",
+  "url": "https://agenciadenoticias.salvador.ba.gov.br/materia/festival-virada-salvador-dispoe-de-estrutura-com-atendimento",
+  "data": "2026-12-31T20:09-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -285,7 +177,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -297,7 +189,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -306,22 +198,10 @@
   "resumo": "A Prefeitura de Foz do Iguaçu decretou situação de emergência em razão dos estragos causados pelos temporais que atingiram o município na terça (29) e quarta-feira (30).",
   "url": "https://www.foz.pr.gov.br/prefeitura-de-foz-do-iguacu-decreta-situacao-de-emergencia-apos-temporais-causarem-estragos-em-todo-o-municipio/",
   "data": "2026-12-31T17:43-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
+  "tema": "Alerta e emergência",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Santarém conquista, pelo segundo ano consecutivo, o Selo FNAS de reconhecimento à gestão da assistência social",
-  "resumo": "Certificação nacional reconhece a responsabilidade da gestão municipal na aplicação dos recursos públicos, a transparência orçamentária e o financiamento da assistência social.",
-  "url": "https://santarem.pa.gov.br/noticias/assistencia-social/santarem-conquista-pelo-segundo-ano-consecutivo-o-selo-fnas-de-reconhecimento-a-gestao-da-assistencia-social-q771hl",
-  "data": "2026-12-31T17:10-03:00",
-  "tema": "Assistência",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -333,7 +213,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -342,10 +222,10 @@
   "resumo": "Nesta quarta-feira (30), penúltimo dia de 2026, a Prefeitura de Parintins, por meio da Secretaria Municipal de Juventude, Esporte e...",
   "url": "https://parintins.am.gov.br/noticia/prefeitura-de-parintins-promove-final-do-copao-eu-amo-pin-no-polo-ze-acu-e-consagra-grupo-ms-campeao",
   "data": "2026-12-31T16:46-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -357,7 +237,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -369,7 +249,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -381,7 +261,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MS",
@@ -393,7 +273,7 @@
   "tema": "Educação",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -402,22 +282,10 @@
   "resumo": "Confraternização, diálogo e aproximação. Foi com este objetivo que, na quarta-feira (31), o prefeito de Rio Branco, Alysson Bestene, participou de um café da manhã com os permissionários e comerciantes do Mercado Elias Mansour.",
   "url": "https://www.riobranco.ac.gov.br/principal/prefeito-participa-de-cafe-da-manha-com-permissionarios-do-mercado-elias-mansour-e-destaca-importancia-dos-trabalhadores/",
   "data": "2026-12-31T14:54-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AC",
-  "cidade": "Rio Branco",
-  "titulo": "NOTA DE ESCLARECIMENTO",
-  "resumo": "Abastecimento de água em Rio Branco",
-  "url": "https://www.riobranco.ac.gov.br/nota/nota-de-esclarecimento-19/",
-  "data": "2026-12-31T14:34-03:00",
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -426,22 +294,10 @@
   "resumo": "A Prefeitura de Porto Alegre decretou situação de emergência, nível II, em todo o território do município, em razão do vendaval que atingiu a Capital na quarta-feira, 30, com rajadas superiores a 100 km/h.",
   "url": "https://prefeitura.poa.br/gp/noticias/porto-alegre-decreta-situacao-de-emergencia-apos-temporal-com-ventos-superiores-100-kmh",
   "data": "2026-12-31T14:28-03:00",
-  "tema": "Meio ambiente",
-  "acao": false,
+  "tema": "Alerta e emergência",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "RS",
-  "cidade": "Porto Alegre",
-  "titulo": "Previsão de pautas: sexta-feira, 1º de janeiro",
-  "resumo": "PLANTÃO DO FERIADO - Os órgãos municipais que desempenham serviços essenciais na Capital atuam em regime de plantão nesta sexta-feira, 1º, feriado de Réveillon. Saiba mais.",
-  "url": "https://prefeitura.poa.br/gcs/noticias/previsao-de-pautas-sexta-feira-1o-de-janeiro",
-  "data": "2026-12-31T14:10-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -453,7 +309,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -465,7 +321,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Novas regras fortalecem o controle e a prevenção da brucelose e tuberculose bovina",
+  "resumo": "Portaria estabelece critérios para realização de exames, vigilância epidemiológica, fiscalização de rebanhos e controle sanitário no Distrito Federal",
+  "url": "https://agenciabrasilia.df.gov.br/w/novas-regras-fortalecem-o-controle-e-a-prevencao-da-brucelose-e-tuberculose-bovina?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T13:55-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -477,7 +345,19 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Vai de Graça vale no feriado e na posse presidencial, além dos domingos",
+  "resumo": "Quem for usar o transporte nesses dias deve passar o cartão na catraca, sem débito.",
+  "url": "https://agenciabrasilia.df.gov.br/w/vai-de-graca-garante-transporte-gratuito-no-df-em-1-3-5-e-6-de-janeiro?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T13:28-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -489,7 +369,19 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Segurança mostra sua força para eventos na Esplanada dos Ministérios",
+  "resumo": "Governadora visitou a Cidade da Segurança, estrutura, que reúne forças distritais e federais",
+  "url": "https://agenciabrasilia.df.gov.br/w/seguranca-mostra-sua-forca-para-eventos-na-esplanada-dos-ministerios?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T13:13-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -501,7 +393,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -513,7 +405,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -525,7 +417,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MS",
@@ -537,7 +429,7 @@
   "tema": "Meio ambiente",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -549,7 +441,67 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Alunos da Guarda Municipal de BH se mobilizam para doar sangue",
+  "resumo": "A mobilização de cerca de 240 alunos do curso de formação da Guarda Civil Municipal de Belo Horizonte (GCMBH) para doar sangue à Fundação Hemominas termina nesta segunda-feira (4).",
+  "url": "https://prefeitura.pbh.gov.br/noticias/alunos-da-guarda-municipal-de-bh-se-mobilizam-para-doar-sangue",
+  "data": "2026-12-31T12:35-03:00",
+  "tema": "Educação",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Prazo para cadastro de expositores da Feira Hippie no Carnaval 2027 é prorrogado até 10 de janeiro",
+  "resumo": "Os feirantes licenciados da Feira Hippie (Feira da Afonso Pena) que atuam nos setores K (casa), D (vestuário), E (vestuário infantil), F (criança), G (bijuterias), H (arranjos e complementos), I (cintos, bolsas e acessórios) e J (calçados) ganharam um novo…",
+  "url": "https://prefeitura.pbh.gov.br/noticias/prazo-para-cadastro-de-expositores-da-feira-hippie-no-carnaval-2027-e-prorrogado-ate-10-de",
+  "data": "2026-12-31T12:34-03:00",
+  "tema": "Cultura e turismo",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Decreto regulamenta incentivos para atrair moradores e negócios para o Centro de BH",
+  "resumo": "Proprietários de imóveis e empreendedores interessados em investir na região central de Belo Horizonte terão regras mais claras para acessar os benefícios da Operação Urbana Simplificada Somos Centro.",
+  "url": "https://prefeitura.pbh.gov.br/noticias/decreto-regulamenta-incentivos-para-atrair-moradores-e-negocios-para-o-centro-de-bh",
+  "data": "2026-12-31T12:34-03:00",
+  "tema": "Emprego e cursos",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Mais profissionais passam a integrar a rede municipal de Saúde de Belo Horizonte",
+  "resumo": "São 123 candidatos aprovados em concurso público que tiveram suas nomeações publicadas no Diário Oficial do Município (DOM) desta quinta-feira (31).",
+  "url": "https://prefeitura.pbh.gov.br/noticias/mais-profissionais-passam-integrar-rede-municipal-de-saude-de-belo-horizonte",
+  "data": "2026-12-31T12:34-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Cadastro de ambulantes para o Carnaval de BH começa na terça-feira (5)",
+  "resumo": "Ambulantes interessados em vender bebidas e adereços durante o Carnaval de Belo Horizonte 2027 devem ficar atentos ao prazo de cadastramento, que começa na terça-feira (5).",
+  "url": "https://prefeitura.pbh.gov.br/noticias/cadastro-de-ambulantes-para-o-carnaval-de-bh-comeca-na-terca-feira-5",
+  "data": "2026-12-31T12:34-03:00",
+  "tema": "Cultura e turismo",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -561,7 +513,19 @@
   "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Obra de modernização do centro cirúrgico do Hospital de Base entra na fase de finalização",
+  "resumo": "Nova estrutura terá 16 salas operatórias, duas preparadas para cirurgias robóticas, além de 18 leitos de recuperação pós-anestésica",
+  "url": "https://agenciabrasilia.df.gov.br/w/obra-de-modernizacao-do-centro-cirurgico-do-hospital-de-base-entra-na-fase-de-finalizacao?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T12:16-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -573,19 +537,19 @@
   "tema": "Impostos e serviços",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
   "cidade": "Campina Grande",
-  "titulo": "SEPARATA DO SEMANÁRIO OFICIAL – 30 DE DEZEMBRO DE 2026",
+  "titulo": "Separata do semanário oficial – 30 de dezembro de 2026",
   "resumo": "Baixar",
   "url": "https://campinagrande.pb.gov.br/separata-do-semanario-oficial-30-de-dezembro-de-2026/",
   "data": "2026-12-31T12:11-03:00",
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -594,10 +558,22 @@
   "resumo": "O prefeito Sebastião Melo se reuniu na manhã desta quinta-feira, 31, com a direção da CEEE Equatorial, na sede da companhia, no bairro Humaitá, para alinhar ações e agilizar o atendimento às ocorrências provocadas pelo temporal que atingiu Porto Alegre na…",
   "url": "https://prefeitura.poa.br/gp/noticias/melo-se-reune-com-direcao-da-ceee-equatorial-para-agilizar-atendimento-ocorrencias-do",
   "data": "2026-12-31T12:10-03:00",
-  "tema": "Impostos e serviços",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Prazo para acompanhamento de saúde pelo Bolsa Família é prorrogado até 21 de janeiro",
+  "resumo": "Crianças e gestantes estão entre o público acompanhado; cumprimento é fundamental para manter o benefício",
+  "url": "https://agenciabrasilia.df.gov.br/w/bolsa-familia-prazo-para-acompanhamento-de-saude-e-prorrogado-ate-21-de-janeiro?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T12:09-03:00",
+  "tema": "Saúde",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -609,7 +585,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -621,19 +597,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Noite de arrocha e talentos locais abre a Virada São Luís 2027 na Cidade da Alegria",
-  "resumo": "O arrocha deu o tom da primeira noite da Virada São Luís 2027. Nesta quarta-feira (30), o...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/4001/noite-de-arrocha-e-talentos-locais-abre-a-virada-sao-luis-2027-na-cidade-da-alegria/",
-  "data": "2026-12-31T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -645,7 +609,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -654,10 +618,10 @@
   "resumo": "Mais de 900 pessoas participaram do almoço especial de Ano Novo servido nesta quinta-feira (31) no Restaurante Popular de Cuiabá. Com...",
   "url": "https://www.cuiaba.mt.gov.br/noticias/mais-de-900-pessoas-aproveitam-almoco-especial-de-ano-novo-no-restaurante-popular",
   "data": "2026-12-31T12:00-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -669,7 +633,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -681,7 +645,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -691,9 +655,9 @@
   "url": "https://www.cuiaba.mt.gov.br/noticias/prefeitura-reforca-proibicao-de-fogos-com-estampido-e-orienta-populacao-sobre-a-legislacao",
   "data": "2026-12-31T12:00-03:00",
   "tema": "Cidade",
-  "acao": false,
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -705,7 +669,7 @@
   "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -717,7 +681,7 @@
   "tema": "Emprego e cursos",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -729,7 +693,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -741,7 +705,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -753,7 +717,55 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Santarém fortalece organização da rede municipal com novo Regimento Escolar",
+  "resumo": "Documento reúne diretrizes para o funcionamento das unidades escolares, contemplando aspectos administrativos, pedagógicos e disciplinares da comunidade escolar.",
+  "url": "https://santarem.pa.gov.br/noticias/educacao/santarem-fortalece-organizacao-da-rede-municipal-com-novo-regimento-escolar-3zlgql",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Educação",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Santarém conquista, pelo segundo ano consecutivo, o Selo FNAS de reconhecimento à gestão da assistência social",
+  "resumo": "Certificação nacional reconhece a responsabilidade da gestão municipal na aplicação dos recursos públicos, a transparência orçamentária e o financiamento da assistência social.",
+  "url": "https://santarem.pa.gov.br/noticias/assistencia-social/santarem-conquista-pelo-segundo-ano-consecutivo-o-selo-fnas-de-reconhecimento-a-gestao-da-assistencia-social-q771hl",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Assistência",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Prefeitura de Santarém homologa resultado final do PSS da Educação e convoca aprovados",
+  "resumo": "Edital nº 001/2026 apresenta a classificação dos candidatos e o cronograma de comparecimento dos aprovados dentro do número de vagas.",
+  "url": "https://santarem.pa.gov.br/noticias/educacao/prefeitura-de-santarem-homologa-resultado-final-do-pss-da-educacao-e-convoca-aprovados-npzzvy",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Educação",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Comitiva federal anuncia medidas após demandas da Prefeitura de Santarém sobre queimadas",
+  "resumo": "Medidas incluem R$ 103,1 milhões em crédito extraordinário para Ibama e ICMBio, reforço das equipes de brigadistas, continuidade da assistência em saúde e ações de segurança alimentar.",
+  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/comitiva-federal-anuncia-medidas-apos-demandas-da-prefeitura-de-santarem-sobre-queimadas-ocqplz",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -765,7 +777,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -777,7 +789,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -786,10 +798,10 @@
   "resumo": "O Instituto de Previdência Social dos Servidores do Município do Natal (NATALPREV) conquistou, nesta quarta-feira (30), a certificação Pró-Gestão RPPS – Nível III, reconhecimento nacional que atesta a adoção de boas práticas na administração do sistema…",
   "url": "https://natal.rn.gov.br/news/post2/46471",
   "data": "2026-12-31T12:00-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -798,22 +810,22 @@
   "resumo": "A Companhia de Serviços Urbanos de Natal (Urbana) informa que não haverá coleta domiciliar de resíduos sólidos nesta sexta-feira (1º de janeiro), em razão do feriado de Confraternização Universal. O serviço será retomado normalmente no sábado (2 de janeiro).",
   "url": "https://natal.rn.gov.br/news/post2/46468",
   "data": "2026-12-31T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
+  "tema": "Cidade",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
   "cidade": "Natal",
-  "titulo": "A Prefeitura do Natal, por meio da Secretaria Municipal de Saúde (SMS), prorrogou até 31 de julho de 2027 a estratégia de resgate vacinal contra o Papilomavírus Humano (HPV) para adolescentes e jovens de 15 a 19 anos que ainda não receberam o imunizante. A medida segue as orientações do Ofício Circular nº 469/2026/SVSA/MS, do Ministério da Saúde, e busca garantir a proteção de quem não foi vacinado na idade preconizada ou não possui registro vacinal.",
-  "resumo": "Vacinação contra o HPV para jovens de 15 a 19 anos é prorrogada até julho em Natal",
+  "titulo": "Vacinação contra o HPV para jovens de 15 a 19 anos é prorrogada até julho em Natal",
+  "resumo": "A vacina disponível é quadrivalente e ajuda a prevenir a infecção pelos tipos 6, 11, 16 e 18 do HPV. Os tipos 16 e 18 são responsáveis por cerca de 71% dos casos de câncer do colo do útero e por grande parte dos demais cânceres relacionados ao vírus, como os…",
   "url": "https://natal.rn.gov.br/news/post2/46467",
   "data": "2026-12-31T12:00-03:00",
   "tema": "Saúde",
-  "acao": false,
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -825,31 +837,163 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RO",
   "cidade": "Porto Velho",
-  "titulo": "Agência de notícias",
+  "titulo": "Thay Reis leva talento da terra ao palco do Viradão do Béra",
   "resumo": "Apresentação da cantora reforçou a presença de artistas regionais na programação da festaProgramação reuniu atrações regionais e nacionais, ampliando",
   "url": "https://agencia.portovelho.ro.gov.br/noticias/59470",
   "data": "2026-12-31T12:00-03:00",
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "“Quando tem festa, tem oportunidade”, diz comerciante no Viradão do Béra",
+  "resumo": "Movimentação de público impulsionou o comércio de alimentos e bebidas no Complexo Madeira-Mamoré e no entornoFesta movimentou o comércio de alimentos e be",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59469",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "“É impressionante”, diz casal sobre estrutura do Viradão do Béra",
+  "resumo": "Programação gratuita contou com equipes de transporte, trânsito, segurança e limpeza para atender o públicoViradão do Béra reúne entretenimento, seguran",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59468",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "Prefeitura mantém atendimentos de urgência durante feriadão em Porto Velho",
+  "resumo": "Saúde, limpeza pública, trânsito e iluminação seguem com equipes de plantão UPAs, Pronto Atendimento Ana Adelaide e Maternidade Mãe Esperança mantêm at",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59467",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Impostos e serviços",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "Estrada de Ferro Madeira-Mamoré vira palco de fé e novas experiências no Viradão do Béra",
+  "resumo": "Complexo histórico reuniu moradores e visitantes em uma noite de louvor que aproximou patrimônio, cultura e celebração religiosaMadeira-Mamoré reúne famí",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59464",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "Thalles Roberto transforma Madeira-Mamoré em palco de fé e louvor",
+  "resumo": "Cantor gospel emocionou o público e conduziu uma multidão em uma noite de celebração no Viradão do BéraThalles Roberto destaca a importância de eventos q",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59466",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "Prefeitura substitui sete manilhas danificadas na avenida Carlos Gomes",
+  "resumo": "Serviço emergencial foi realizado no cruzamento com a rua Júlio de Castilho; próxima etapa prevê a recomposição do asfaltoPrefeitura substitui manilhas da",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59465",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "“Nem a chuva segura o povo de Deus”, diz casal durante show de Thalles Roberto",
+  "resumo": "Mesmo com a chuva, público chegou cedo ao Complexo da Estrada de Ferro Madeira-Mamoré para acompanhar o show de Thalles Roberto e as demais apresentaçõesMes",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59463",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "Marília Tavares sobe ao palco do Viradão do Béra para celebrar a chegada de 2027",
+  "resumo": "Cantora roraimense é destaque da programação desta quinta-feira (31), que celebra a chegada de 2027 com entrada gratuitaMarília Tavares é a atração nacio",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59460",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "SP",
   "cidade": "São Paulo",
-  "titulo": "Prefeitura de São Paulo",
+  "titulo": "Cidade de São Paulo completa sete anos sem fila nas creches municipais; em 2016, espera chegava a 65 mil crianças",
   "resumo": "Prefeitura encerra 2026 com mais de 314 mil bebês e crianças de até 3 anos atendidos na Rede Municipal de Ensino; famílias que procuram uma vaga têm atendimento garantido",
   "url": "https://prefeitura.sp.gov.br/w/cidade-de-s%C3%A3o-paulo-completa-sete-anos-sem-fila-nas-creches-municipais-em-2016-espera-chegava-a-65-mil-crian%C3%A7as",
   "data": "2026-12-31T12:00-03:00",
-  "tema": "Emprego e cursos",
+  "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "TO",
+  "cidade": "Palmas",
+  "titulo": "Em solenidade na Câmara de Palmas, Eduardo Siqueira Campos reafirma alinhamento dos poderes e gestão centrada na transformação da cidade",
+  "resumo": "Durante cerimônia de posse da Mesa Diretora da Casa, eleita para o biênio 2027/2028, o prefeito de Palmas destacou ainda o respeito à democracia e ao Poder Legislativo",
+  "url": "https://www.palmas.to.gov.br/core/noticias/em-solenidade-na-camara-de-palmas-eduardo-siqueira-campos-reafirma-alinhamento-dos-poderes-e-gestao-centrada-na-transformacao-da-cidade/",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "TO",
+  "cidade": "Palmas",
+  "titulo": "Feira Popular da Arno 33 é entregue à população palmense com estrutura modernizada",
+  "resumo": "Com investimento de R$ 2 milhões, espaço passa a contar com 28 boxes, estrutura moderna e melhores condições para feirantes e consumidores",
+  "url": "https://www.palmas.to.gov.br/core/noticias/prefeitura-de-palmas-entrega-feira-popular-da-arno-33-revitalizada-apos-sete-meses-de-obras/",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "TO",
+  "cidade": "Palmas",
+  "titulo": "Jornada de seis horas nos órgãos municipais da Capital é mantida pela Prefeitura de Palmas em 2027",
+  "resumo": "O município de Palmas seguirá com o horário de funcionamento dos órgãos e entidades da Administração Pública Municipal de seis horas ininterruptas, das 13 às 19 horas, em 2027.",
+  "url": "https://www.palmas.to.gov.br/core/noticias/jornada-de-seis-horas-nos-orgaos-municipais-da-capital-e-mantida-pela-prefeitura-de-palmas-em-2027/",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Impostos e serviços",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "TO",
@@ -861,7 +1005,19 @@
   "tema": "Impostos e serviços",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MA",
+  "cidade": "São Luís",
+  "titulo": "Noite de arrocha e talentos locais abre a Virada São Luís 2027 na Cidade da Alegria",
+  "resumo": "O arrocha deu o tom da primeira noite da Virada São Luís 2027. Nesta quarta-feira (30), o...",
+  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/4001/noite-de-arrocha-e-talentos-locais-abre-a-virada-sao-luis-2027-na-cidade-da-alegria/",
+  "data": "2026-12-31T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:01-03:00"
  },
  {
   "uf": "PB",
@@ -873,31 +1029,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "MG",
-  "cidade": "Belo Horizonte",
-  "titulo": "Portal da Prefeitura de Belo Horizonte",
-  "resumo": "Os feirantes licenciados da Feira Hippie (Feira da Afonso Pena) que atuam nos setores K (casa), D (vestuário), E (vestuário infantil), F (criança), G (bijuterias), H (arranjos e complementos), I (cintos, bolsas e acessórios) e J (calçados) ganharam um novo…",
-  "url": "https://prefeitura.pbh.gov.br/noticias/prazo-para-cadastro-de-expositores-da-feira-hippie-no-carnaval-2027-e-prorrogado-ate-10-de",
-  "data": "2026-12-31T11:50-03:00",
-  "tema": "Cultura e turismo",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Mulheres vítimas de violência terão aviso prévio sobre mudanças em medidas protetivas no DF",
+  "resumo": "Lei sancionada pela governadora Celina Leão estabelece antecedência mínima de dez dias para comunicação sobre decisões que encerrem medidas contra agressores",
+  "url": "https://agenciabrasilia.df.gov.br/w/mulheres-vitimas-de-violencia-terao-aviso-previo-sobre-mudancas-em-medidas-protetivas-no-df?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T11:35-03:00",
+  "tema": "Assistência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Prefeitura de Santarém homologa resultado final do PSS da Educação e convoca aprovados",
-  "resumo": "Edital nº 001/2026 apresenta a classificação dos candidatos e o cronograma de comparecimento dos aprovados dentro do número de vagas.",
-  "url": "https://santarem.pa.gov.br/noticias/educacao/prefeitura-de-santarem-homologa-resultado-final-do-pss-da-educacao-e-convoca-aprovados-npzzvy",
-  "data": "2026-12-31T11:32-03:00",
-  "tema": "Educação",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MS",
@@ -909,7 +1053,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Lei estabelece regras quando identificada situação de convivência conjugal envolvendo menores de 14 anos",
+  "resumo": "Norma foi assinada pelo prefeito de Curitiba em exercício, Tico Kuzma, no último dia de 2026 e entra em vigor em 60 dias",
+  "url": "https://www.curitiba.pr.gov.br/noticias/lei-estabelece-regras-quando-identificada-situacao-de-convivencia-conjugal-envolvendo-menores-de-14-anos/86623?utm_content=mldn",
+  "data": "2026-12-31T11:10-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -918,34 +1074,22 @@
   "resumo": "UBSs afetadas são as dos bairros Campus do Iguaçu, Jardim São Paulo 1 e Jardim São Paulo 2. A Secretaria Municipal da Saúde (SMSA) informa que três Unidades Básicas de Saúde (UBSs) de Foz do Iguaçu sofreram danos em decorrência do temporal que atingiu o…",
   "url": "https://www.foz.pr.gov.br/temporal-causa-danos-em-tres-ubss-e-atendimentos-serao-transferidos-para-outras-unidades-a-partir-de-segunda-feira-4/",
   "data": "2026-12-31T11:07-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Macapá tem festa na hora da virada: primeira noite de programação da Prefeitura de Macapá embala o público na Jacy Barata",
-  "resumo": "A programação “Fim de ano no meio do mundo: Macapá tem festa na hora da virada!” começou movimentada nesta quarta-feira, 30, na Praça Jacy Barata, com apresentações de artistas nacionais e locais.",
-  "url": "https://agencia.macapa.ap.gov.br/macapa-tem-festa-na-hora-da-virada-primeira-noite-de-programacao-da-prefeitura-de-macapa-embala-o-publico-na-jacy-barata/",
-  "data": "2026-12-31T10:34-03:00",
-  "tema": "Cultura e turismo",
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Ação social leva crianças e adolescentes ao parque de diversões",
+  "resumo": "Iniciativa é fruto de parceria da Sedes-DF com o Instituto Inclusão de Promoção Social",
+  "url": "https://agenciabrasilia.df.gov.br/w/acao-social-leva-criancas-e-adolescentes-ao-parque-de-diversoes?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T10:43-03:00",
+  "tema": "Meio ambiente",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Prefeitura de Macapá entrega Praça do Coco com 36 quiosques revitalizados",
-  "resumo": "A Prefeitura de Macapá entregou, nesta quarta-feira, 30, a Praça do Coco revitalizada, um dos principais pontos turísticos da capital.",
-  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-entrega-praca-do-coco-com-36-quiosques-revitalizados/",
-  "data": "2026-12-31T10:33-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -957,7 +1101,7 @@
   "tema": "Assistência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -969,7 +1113,19 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Réveillon, samba e cinema estão nas opções do primeiro fim de semana de 2027",
+  "resumo": "Programação inclui festas gratuitas na Esplanada dos Ministérios e na Praça dos Orixás, além de sessões para toda a família no Cine Brasília",
+  "url": "https://agenciabrasilia.df.gov.br/w/r%C3%A9veillon-samba-e-cinema-est%C3%A3o-nas-op%C3%A7%C3%B5es-do-primeiro-fim-de-semana-de-2027?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T10:25-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -981,7 +1137,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "DF",
+  "cidade": "Brasília",
+  "titulo": "Zoológico de Brasília terá cinco corridas oficiais em 2027; confira as datas",
+  "resumo": "Atividades terão modalidades de corrida e caminhada, com percursos de 3 km e 6 km, proporcionando a participação de diferentes públicos",
+  "url": "https://agenciabrasilia.df.gov.br/w/zoologico-de-brasilia-tera-cinco-corridas-oficiais-em-2027-confira-as-datas?redirect=%2Fnoticias%2F",
+  "data": "2026-12-31T10:08-03:00",
+  "tema": "Esporte",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -993,7 +1161,7 @@
   "tema": "Emprego e cursos",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1005,7 +1173,67 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "IPMC fortalece iniciativas para aposentados e pensionistas da Prefeitura",
+  "resumo": "Programa Vida Nova, preparação para a aposentadoria e gestão previdenciária responsável e transparente estão entre as iniciativas do Instituto em 2026",
+  "url": "https://www.curitiba.pr.gov.br/noticias/ipmc-fortalece-iniciativas-para-aposentados-e-pensionistas-da-prefeitura/86479?utm_content=mldn",
+  "data": "2026-12-31T10:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Aprev do Servidor ultrapassa R$ 111 milhões em patrimônio da previdência complementar",
+  "resumo": "Fundação é responsável pela gestão dos recursos de cerca de 8,4 mil servidores da Prefeitura de Curitiba, além de 1,2 mil trabalhadores de mais oito cidades",
+  "url": "https://www.curitiba.pr.gov.br/noticias/aprev-do-servidor-ultrapassa-r-111-milhoes-em-patrimonio-da-previdencia-complementar/86474?utm_content=mldn",
+  "data": "2026-12-31T10:00-03:00",
+  "tema": "Emprego e cursos",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "ICS amplia serviços digitais, fortalece programas assistenciais e intensifica ações de prevenção",
+  "resumo": "Instituto ampliou o atendimento a crianças com necessidades especiais e registrou crescimento de 26% nos exames preventivos para mulheres e de 32% em procedimentos do programa Oncovida",
+  "url": "https://www.curitiba.pr.gov.br/noticias/ics-amplia-servicos-digitais-fortalece-programas-assistenciais-e-intensifica-acoes-de-prevencao/86477?utm_content=mldn",
+  "data": "2026-12-31T10:00-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Prefeitura faz concursos públicos, contrata 1.397 profissionais e garante avanços aos servidores",
+  "resumo": "Secretaria Municipal de Gestão de Pessoal fez processos seletivos, procedimentos de carreira com ganhos para quem já é servidor e pesquisas para identificar a qualidade dos ambientes de trabalho",
+  "url": "https://www.curitiba.pr.gov.br/noticias/prefeitura-faz-concursos-publicos-contrata-1397-profissionais-e-garante-avancos-aos-servidores/86481?utm_content=mldn",
+  "data": "2026-12-31T10:00-03:00",
+  "tema": "Emprego e cursos",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Investimento em cultura recupera espaços históricos e fortalece a produção artística local",
+  "resumo": "Recursos contribuíram para melhorar a rede cultural da cidade e produzir e apoiar eventos que movimentam o calendário da capital paranaense o ano inteiro, como Carnaval e Natal",
+  "url": "https://www.curitiba.pr.gov.br/noticias/investimento-em-cultura-recupera-espacos-historicos-e-fortalece-a-producao-artistica-local/86395?utm_content=mldn",
+  "data": "2026-12-31T10:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1017,19 +1245,7 @@
   "tema": "Emprego e cursos",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Prefeitura de Macapá reforça serviços e segurança na Praça Jacy Barata durante o Réveillon",
-  "resumo": "A Prefeitura de Macapá preparou uma grande operação integrada de serviços e segurança para garantir que a população possa aproveitar com tranquilidade, conforto e leveza as quatro noites de festa do Fim de Ano no Meio do Mundo que iniciou nesta quarta-feira…",
-  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-reforca-servicos-e-seguranca-na-praca-jacy-barata-durante-o-reveillon/",
-  "data": "2026-12-31T09:25-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1038,10 +1254,10 @@
   "resumo": "Até novembro deste ano, as equipes da Prefeitura de Porto Alegre executaram 25.315 intervenções de manejo arbóreo e poda preventiva, além de atendimentos emergenciais em diferentes pontos da cidade.",
   "url": "https://prefeitura.poa.br/smsurb/noticias/equipes-da-prefeitura-realizam-25315-acoes-de-manejo-e-poda-preventiva-neste-ano",
   "data": "2026-12-31T09:23-03:00",
-  "tema": "Impostos e serviços",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1053,7 +1269,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1065,19 +1281,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Comitiva federal anuncia medidas após demandas da Prefeitura de Santarém sobre queimadas",
-  "resumo": "Medidas incluem R$ 103,1 milhões em crédito extraordinário para Ibama e ICMBio, reforço das equipes de brigadistas, continuidade da assistência em saúde e ações de segurança alimentar.",
-  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/comitiva-federal-anuncia-medidas-apos-demandas-da-prefeitura-de-santarem-sobre-queimadas-ocqplz",
-  "data": "2026-12-31T09:13-03:00",
-  "tema": "Saúde",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1089,19 +1293,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Empreendedorismo ganha força com programação de fim de ano da Prefeitura de Macapá",
-  "resumo": "Iniciou nesta quarta-feira, 30, a programação de fim de ano promovida pela Prefeitura de Macapá na Praça Jacy Barata. A festa da virada reúne, ao longo de quatro dias, moradores e visitantes e, com eles, movimenta a economia da cidade.",
-  "url": "https://agencia.macapa.ap.gov.br/empreendedorismo-ganha-forca-com-programacao-de-fim-de-ano-da-prefeitura-de-macapa/",
-  "data": "2026-12-31T09:02-03:00",
-  "tema": "Emprego e cursos",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1113,7 +1305,7 @@
   "tema": "Impostos e serviços",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -1125,7 +1317,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1137,7 +1329,7 @@
   "tema": "Impostos e serviços",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RS",
@@ -1149,7 +1341,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -1161,7 +1353,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MS",
@@ -1173,7 +1365,7 @@
   "tema": "Impostos e serviços",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -1182,10 +1374,10 @@
   "resumo": "Diante dos fortes temporais que atingiram Foz do Iguaçu nos últimos dois dias, provocando danos em diferentes regiões da cidade, interrupções no fornecimento de energia elétrica, água e internet, além de bloqueios de vias públicas, a Prefeitura de Foz do…",
   "url": "https://www.foz.pr.gov.br/comunicado-oficial-cancelamento-da-festa-da-virada-na-praca-da-paz/",
   "data": "2026-12-31T08:09-03:00",
-  "tema": "Cidade",
-  "acao": false,
+  "tema": "Alerta e emergência",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -1197,7 +1389,7 @@
   "tema": "Saúde",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1209,7 +1401,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -1218,10 +1410,10 @@
   "resumo": "Foz do Iguaçu amanheceu nesta quinta-feira (31) diante de um cenário de destruição provocado pelo forte temporal que atingiu o município no fim da tarde desta quarta-feira (30).",
   "url": "https://www.foz.pr.gov.br/temporal-de-proporcoes-devastadoras-deixa-foz-do-iguacu-em-situacao-de-emergencia-e-provoca-destruicao-por-toda-a-cidade/",
   "data": "2026-12-31T07:35-03:00",
-  "tema": "Meio ambiente",
-  "acao": false,
+  "tema": "Alerta e emergência",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1233,7 +1425,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1245,7 +1437,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1257,7 +1449,7 @@
   "tema": "Emprego e cursos",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1267,9 +1459,9 @@
   "url": "https://www.manaus.am.gov.br/noticia/valorizacao/conservacao-bom-uso-rua-gastronomica/",
   "data": "2026-12-30T20:03-03:00",
   "tema": "Cidade",
-  "acao": false,
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1281,7 +1473,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -1290,10 +1482,10 @@
   "resumo": "Pelo segundo dia consecutivo, equipes da Defesa Civil, das secretarias municipais e voluntários atuam no atendimento às ocorrências provocadas pelos temporais que atingiram Foz do Iguaçu.",
   "url": "https://www.foz.pr.gov.br/prefeitura-avalia-estragos-causados-por-novo-temporal/",
   "data": "2026-12-30T19:58-03:00",
-  "tema": "Meio ambiente",
-  "acao": false,
+  "tema": "Alerta e emergência",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1305,7 +1497,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1317,7 +1509,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -1329,7 +1521,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1341,7 +1533,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1353,19 +1545,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Justiça determina desocupação da sede da Prefeitura de Santarém e garante continuidade dos serviços públicos",
-  "resumo": "Decisão liminar assegurou o restabelecimento da energia elétrica e foi cumprida após comunicação aos manifestantes.",
-  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/justica-determina-desocupacao-da-sede-da-prefeitura-de-santarem-e-garante-continuidade-dos-servicos-publicos-pwehne",
-  "data": "2026-12-30T18:12-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -1374,10 +1554,10 @@
   "resumo": "Em razão das fortes chuvas desta quarta-feira (30), a programação da Feirinha da JK no Natal de Águas e Luzes foi cancelada na noite de hoje.",
   "url": "https://www.foz.pr.gov.br/feirinha-da-jk-e-cancelada-nesta-quarta-feira-30-devido-as-chuvas/",
   "data": "2026-12-30T18:07-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Meio ambiente",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1389,7 +1569,7 @@
   "tema": "Saúde",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1401,7 +1581,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -1413,7 +1593,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1425,19 +1605,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "ES",
   "cidade": "Vitória",
-  "titulo": "Prefeitura de Vitória",
+  "titulo": "Copa Vitória de Futebol de Areia reúne 18 equipes na Arena de Verão 2027",
   "resumo": "A Arena de Verão 2027 recebe, entre os dias 4 e 21 de janeiro, mais uma edição da Copa Vitória de Futebol de Areia.",
   "url": "https://www.vitoria.es.gov.br/noticia/copa-vitoria-de-futebol-de-areia-reune-18-equipes-na-arena-de-verao-2027-58096",
   "data": "2026-12-30T17:00-03:00",
   "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PB",
@@ -1449,7 +1629,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -1461,7 +1641,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -1470,10 +1650,10 @@
   "resumo": "Durante entrevista à Difusora Acreana, Adauto Gois destacou a geração de emprego e renda, a parceria entre Prefeitura e Governo do Estado e anunciou a gratuidade do transporte coletivo para a população prestigiar as festividades",
   "url": "https://www.riobranco.ac.gov.br/casa-civil/secretario-da-casa-civil-avalia-programacao-natalina-e-destaca-atracoes-especiais-desta-quarta-feira-na-praca-da-revolucao/",
   "data": "2026-12-30T16:40-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1485,7 +1665,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -1497,7 +1677,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -1509,7 +1689,7 @@
   "tema": "Emprego e cursos",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -1521,19 +1701,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Semurb mantém serviços semanais de limpeza e coleta de resíduos nas praias de Alter do Chão",
-  "resumo": "Ações contemplam a praia do Cajueiro, área do CAT e trecho até o Jacundá I, contribuindo para a preservação ambiental e a organização da vila.",
-  "url": "https://santarem.pa.gov.br/noticias/urbanismo-e-servicos-publicos/semurb-mantem-servicos-semanais-de-limpeza-e-coleta-de-residuos-nas-praias-de-alter-do-chao-fmgquc",
-  "data": "2026-12-30T15:58-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -1545,7 +1713,7 @@
   "tema": "Assistência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -1554,10 +1722,10 @@
   "resumo": "Equipes da Defesa Civil e da SMCCI atuaram nos bairros Novo Horizonte e Nova Esperança com serviços de desobstrução, limpeza e enfrentamento aos efeitos do período chuvoso",
   "url": "https://www.riobranco.ac.gov.br/defesa-civil/prefeitura-de-rio-branco-realiza-acoes-integradas-de-drenagem-e-prevencao-a-alagamentos-em-tres-pontos-da-capital/",
   "data": "2026-12-30T15:46-03:00",
-  "tema": "Trânsito e obras",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -1569,7 +1737,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -1581,7 +1749,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -1593,7 +1761,7 @@
   "tema": "Trânsito e obras",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -1605,7 +1773,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "PBH amplia locais de fiscalização da temperatura interna dos ônibus",
+  "resumo": "A medição da temperatura dentro dos veículos do transporte coletivo de Belo Horizonte, realizada pelas equipes de fiscalização da Superintendência de Mobilidade do Município de Belo Horizonte (Sumob), passa a ser permitida também em 20 corredores…",
+  "url": "https://prefeitura.pbh.gov.br/noticias/pbh-amplia-locais-de-fiscalizacao-da-temperatura-interna-dos-onibus",
+  "data": "2026-12-30T14:49-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -1617,7 +1797,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "GO",
@@ -1629,7 +1809,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -1641,7 +1821,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "SP",
+  "cidade": "Campos do Jordão",
+  "titulo": "Governo Municipal notifica Sabesp por falhas no abastecimento",
+  "resumo": "Ao menos quatro bairros foram afetados no fim de semana; calor recorde em Campos do Jordão exige consumo racional da água",
+  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3157&c=1",
+  "data": "2026-12-30T14:23-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -1653,7 +1845,55 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "ES",
+  "cidade": "Vitória",
+  "titulo": "Rua de Lazer e ciclofaixa funcionarão até meio-dia nesta sexta-feira (1º)",
+  "resumo": "Moradores e turistas que planejam iniciar o ano praticando esportes ou curtindo momentos de recreação nas Ruas de Lazer de Camburi e do Centro devem ficar atentos, pois funcionarão das 5 às 12 horas nesta sexta-feira, primeiro dia de 2027.",
+  "url": "https://www.vitoria.es.gov.br/noticia/rua-de-lazer-e-ciclofaixa-funcionarao-ate-meio-dia-nesta-sexta-feira-1o-58098",
+  "data": "2026-12-30T14:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Emissão de guias pelo sistema da PBH será suspensa nesta quinta-feira (31)",
+  "resumo": "A emissão de guias pelo Sisdram (Sistema de Emissão de Dram - Documento de Recolhimento e Arrecadação Municipal) estará suspensa nesta quinta-feira (31) em virtude do fechamento do balanço anual das instituições bancárias.",
+  "url": "https://prefeitura.pbh.gov.br/noticias/emissao-de-guias-pelo-portal-da-pbh-sera-interrompida-nesta-quinta-feira-31",
+  "data": "2026-12-30T13:47-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "ES",
+  "cidade": "Vitória",
+  "titulo": "Nova história: famílias atingidas por deslizamento recebem novo lar",
+  "resumo": "Em dezembro de 2013, a chuva derrubou parte de uma encosta no bairro Consolação e atingiu as casas de Aloísio Monteiro, hoje com 67 anos, e da cunhada dele, Maria Aparecida, de 79.",
+  "url": "https://www.vitoria.es.gov.br/noticia/nova-historia-familias-atingidas-por-deslizamento-recebem-novo-lar-58090",
+  "data": "2026-12-30T13:45-03:00",
+  "tema": "Alerta e emergência",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "ES",
+  "cidade": "Vitória",
+  "titulo": "Prefeita Cris Samorini entrega títulos de propriedade a mais 177 famílias do bairro Resistência",
+  "resumo": "A Prefeitura de Vitória entregou, na noite desta segunda-feira (28), mais 177 títulos de legitimação fundiária em Resistência. Com o documento, as famílias deixam de ser possuidoras e passam a ser proprietárias dos terrenos onde construíram suas casas.",
+  "url": "https://www.vitoria.es.gov.br/noticia/prefeita-cris-samorini-entrega-titulos-de-propriedade-a-mais-177-familias-do-bairro-resistencia-58091",
+  "data": "2026-12-30T13:15-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -1665,7 +1905,19 @@
   "tema": "Educação",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Prefeitura fortalece calendário turístico de 2027 com apoio a 28 eventos",
+  "resumo": "O resultado do edital de patrocínio “Belo Horizonte – Cidade dos Eventos” foi divulgado nesta quarta-feira (30), no Diário Oficial do Município (DOM), e selecionou 28 projetos com potencial turístico para receber R$ 2,95 milhões em apoio financeiro da…",
+  "url": "https://prefeitura.pbh.gov.br/noticias/prefeitura-fortalece-calendario-turistico-de-2027-com-apoio-28-eventos",
+  "data": "2026-12-30T13:12-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -1677,7 +1929,31 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Operação de trânsito para evento de Ano Novo, na Praça da Liberdade",
+  "resumo": "A operação de trânsito para um evento de Ano Novo, que será realizado na Praça da Liberdade, começa nesta quarta-feira (30).",
+  "url": "https://prefeitura.pbh.gov.br/noticias/operacao-de-transito-para-evento-de-ano-novo-na-praca-da-liberdade",
+  "data": "2026-12-30T13:11-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "MG",
+  "cidade": "Belo Horizonte",
+  "titulo": "Operação de trânsito para o evento “Virada da Pampulha”",
+  "resumo": "A operação de trânsito para o evento “Virada da Pampulha” começa nesta quinta-feira (31). Durante a celebração, agentes da Unidade Integrada de Trânsito (BHTrans, Polícia Militar e Guarda Municipal) irão operar o trânsito na região e orientar motoristas e…",
+  "url": "https://prefeitura.pbh.gov.br/noticias/operacao-de-transito-para-o-evento-virada-da-pampulha",
+  "data": "2026-12-30T13:10-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -1689,7 +1965,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -1701,7 +1977,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -1713,7 +1989,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -1725,7 +2001,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -1737,7 +2013,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -1746,10 +2022,10 @@
   "resumo": "Equipes trabalham na rede elétrica foi atingida por árvores que caíram com a força do vento. Imóveis foram destelhados.",
   "url": "https://www.foz.pr.gov.br/forca-tarefa-da-prefeitura-continua-mobilizada-para-atender-ocorrencias-provocadas-pelo-temporal/",
   "data": "2026-12-30T12:39-03:00",
-  "tema": "Meio ambiente",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MS",
@@ -1761,7 +2037,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -1773,31 +2049,19 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Retrospectiva 2026: São Luís amplia investimentos e avança em áreas estratégicas para a...",
-  "resumo": "Ao longo de 2026, a Prefeitura de São Luís consolidou um ciclo de entregas, investimentos e...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/4000/retrospectiva-2026-sao-luis-amplia-investimentos-e-avanca-em-areas-estrategicas-para-a-populacao/",
+  "uf": "ES",
+  "cidade": "Guarapari",
+  "titulo": "Prefeitura de Guarapari renova contratos dos profissionais do magistério para 2027 - PREFEITURA MUNICIPAL DE GUARAPARI - ES",
+  "resumo": "Renovação contempla todos os profissionais do magistério da rede municipal e busca garantir mais organização para o próximo ano letivo.",
+  "url": "https://www.guarapari.es.gov.br/noticia/ler/2695/prefeitura-de-guarapari-renova-contratos-dos-profissionais-do-magisterio-para-2027",
   "data": "2026-12-30T12:00-03:00",
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Prefeitura de São Luís prepara grande festa da virada na Cidade da Alegria",
-  "resumo": "A Prefeitura de São Luís, por meio da Secretaria Municipal de Cultura (Secult), realiza, nesta...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/3998/prefeitura-de-sao-luis-prepara-grande-festa-da-virada-na-cidade-da-alegria/",
-  "data": "2026-12-30T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -1809,7 +2073,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -1821,7 +2085,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MT",
@@ -1833,7 +2097,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MG",
@@ -1845,7 +2109,31 @@
   "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Justiça determina desocupação da sede da Prefeitura de Santarém e garante continuidade dos serviços públicos",
+  "resumo": "Decisão liminar assegurou o restabelecimento da energia elétrica e foi cumprida após comunicação aos manifestantes.",
+  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/justica-determina-desocupacao-da-sede-da-prefeitura-de-santarem-e-garante-continuidade-dos-servicos-publicos-pwehne",
+  "data": "2026-12-30T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Semurb mantém serviços semanais de limpeza e coleta de resíduos nas praias de Alter do Chão",
+  "resumo": "Ações contemplam a praia do Cajueiro, área do CAT e trecho até o Jacundá I, contribuindo para a preservação ambiental e a organização da vila.",
+  "url": "https://santarem.pa.gov.br/noticias/urbanismo-e-servicos-publicos/semurb-mantem-servicos-semanais-de-limpeza-e-coleta-de-residuos-nas-praias-de-alter-do-chao-fmgquc",
+  "data": "2026-12-30T12:00-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -1854,10 +2142,10 @@
   "resumo": "A Prefeitura do Natal participou, na tarde desta quarta-feira (30), de uma reunião para apresentação do Plano Emergencial de Controle e Mitigação da Poluição por Óleo nas Praias do Rio Grande do Norte.",
   "url": "https://natal.rn.gov.br/news/post2/46470",
   "data": "2026-12-30T12:00-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -1869,7 +2157,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -1878,10 +2166,10 @@
   "resumo": "O prefeito Paulinho Freire realizou uma visita técnica à orla de Ponta Negra, na tarde desta quarta-feira (30), para acompanhar o funcionamento dos novos equipamentos de limpeza urbana.",
   "url": "https://natal.rn.gov.br/news/post2/46454",
   "data": "2026-12-30T12:00-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Impostos e serviços",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -1893,7 +2181,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RN",
@@ -1902,10 +2190,22 @@
   "resumo": "Os permissionários da comunidade do Maruim receberam, nesta quarta-feira (30), as chaves dos quiosques e boxes do eixo 3 do Centro Comercial do Maruim.",
   "url": "https://natal.rn.gov.br/news/post2/46463",
   "data": "2026-12-30T12:00-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "RO",
+  "cidade": "Porto Velho",
+  "titulo": "“Finalmente teremos paz”, diz comerciante sobre câmeras 24 horas na Carlos Gomes",
+  "resumo": "Dez totens de monitoramento serão instalados entre as avenidas Jorge Teixeira e Farquar para reforçar a segurança de comerciantes e frequentadoresDez totens",
+  "url": "https://agencia.portovelho.ro.gov.br/noticias/59461",
+  "data": "2026-12-30T12:00-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RR",
@@ -1917,7 +2217,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RR",
@@ -1929,7 +2229,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RR",
@@ -1939,9 +2239,21 @@
   "url": "https://boavista.rr.gov.br/noticias/2026/12/ano-novo-saiba-como-funcionarao-saude-transporte-publico-e-outros-servicos-essenciais-durante-o-feriadao",
   "data": "2026-12-30T12:00-03:00",
   "tema": "Saúde",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "titulo": "Dezembro nem acabou e Smart Sampa já tirou das ruas 32 traficantes, seis assassinos, quatro estupradores e 20 assaltantes",
+  "resumo": "Nestes 30 dias do mês, sistema ajudou a prender 226 foragidos na cidade de São Paulo e a identificar suspeito de esfaquear turista na Augusta e integrantes de quadrilha especializada em roubo de joias no Morumbi",
+  "url": "https://prefeitura.sp.gov.br/w/dezembro-nem-acabou-e-smart-sampa-j%C3%A1-tirou-das-ruas-32-traficantes-seis-assassinos-quatro-estupradores-e-20-assaltantes",
+  "data": "2026-12-30T12:00-03:00",
+  "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "TO",
@@ -1953,7 +2265,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "TO",
@@ -1965,7 +2277,19 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "TO",
+  "cidade": "Palmas",
+  "titulo": "Transmissão ao vivo",
+  "resumo": "Previpalmas encerra 2026 com carteira acima de R$ 2 bilhões, conquista certificado do Pró-Gestão e aprova PCCR do órgão",
+  "url": "https://www.palmas.to.gov.br/core/noticias/?search=Balan%C3%A7o%202026",
+  "data": "2026-12-30T12:00-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "TO",
@@ -1977,7 +2301,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "TO",
@@ -1989,7 +2313,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "TO",
@@ -1999,9 +2323,9 @@
   "url": "https://www.palmas.to.gov.br/core/noticias/prefeitura-de-palmas-orienta-tutores-sobre-cuidados-com-animais-de-estimacao-durante-a-festa-da-virada/",
   "data": "2026-12-30T12:00-03:00",
   "tema": "Saúde",
-  "acao": false,
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2013,7 +2337,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2025,7 +2349,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2037,7 +2361,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AL",
@@ -2049,7 +2373,7 @@
   "tema": "Assistência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -2061,7 +2385,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2073,7 +2397,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2085,7 +2409,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2097,7 +2421,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2109,7 +2433,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RJ",
@@ -2121,7 +2445,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -2130,10 +2454,10 @@
   "resumo": "A Prefeitura de Teresina, por meio da Secretaria Municipal de Finanças (Semf), informa que termina nesta quarta-feira (30) o prazo para pagamento das taxas de licenciamento das atividades econômicas referentes ao exercício de 2027.",
   "url": "https://www.teresina.pi.gov.br/prazo-para-pagamento-das-taxas-de-licenciamento-2027-termina-nesta-quarta-feira-30/",
   "data": "2026-12-30T10:31-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Impostos e serviços",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -2145,7 +2469,7 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PI",
@@ -2155,9 +2479,9 @@
   "url": "https://www.teresina.pi.gov.br/confira-os-servicos-de-saude-que-funcionarao-durante-o-feriado-de-ano-novo/",
   "data": "2026-12-30T09:07-03:00",
   "tema": "Saúde",
-  "acao": false,
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -2169,7 +2493,19 @@
   "tema": "Emprego e cursos",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Bairro Novo do Caximba chega a 60% de moradias entregues; habitação é destaque na Regional Tatuquara",
+  "resumo": "Regional também teve entregas na saúde, melhorias na infraestrutura dos bairros e novos espaços de alimentação e convivência",
+  "url": "https://www.curitiba.pr.gov.br/noticias/bairro-novo-do-caximba-chega-a-60-de-moradias-entregues-habitacao-e-destaque-na-regional-tatuquara/86443?utm_content=mldn",
+  "data": "2026-12-30T08:10-03:00",
+  "tema": "Assistência",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -2178,10 +2514,10 @@
   "resumo": "Árvores e galhos caíram em vários bairros e obstruíram ruas e avenidas. As equipes da Prefeitura de Foz do Iguaçu trabalham para minimizar os impactos causados pelo temporal que atingiu o município no fim da tarde desta terça-feira (29).",
   "url": "https://www.foz.pr.gov.br/equipes-da-prefeitura-trabalham-para-atender-moradores-e-situacoes-de-emergencia-apos-temporal-atingir-foz-do-iguacu/",
   "data": "2026-12-29T22:21-03:00",
-  "tema": "Meio ambiente",
+  "tema": "Alerta e emergência",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "PR",
@@ -2190,10 +2526,10 @@
   "resumo": "A Prefeitura de Foz do Iguaçu, por meio da Secretaria Municipal de Meio Ambiente, notificou formalmente nesta segunda-feira (28) a Companhia de Saneamento do Paraná (Sanepar) em razão do desabastecimento freqüente de água registrado em diferentes regiões do…",
   "url": "https://www.foz.pr.gov.br/prefeitura-notifica-sanepar-sobre-desabastecimento-frequentes-de-agua-em-foz-do-iguacu/",
   "data": "2026-12-29T21:43-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Meio ambiente",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -2205,19 +2541,19 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Prefeitura de Santarém solicita reforço e continuidade do apoio federal e estadual no combate às queimadas",
-  "resumo": "Ofício encaminhado aos governos Federal e Estadual aponta agravamento da qualidade do ar, registra mais de 1,2 mil atendimentos de intoxicação por fumaça e apresenta medidas urgentes para proteger a população.",
-  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/prefeitura-de-santarem-solicita-reforco-e-continuidade-do-apoio-federal-e-estadual-no-combate-as-queimadas-s8nsc1",
-  "data": "2026-12-29T16:35-03:00",
-  "tema": "Impostos e serviços",
+  "uf": "ES",
+  "cidade": "Vitória",
+  "titulo": "Implanon: Saúde da capital registra quase 3 mil inserções do método contraceptivo em 2026",
+  "resumo": "A Secretaria Municipal de Saúde (Semus) ampliou, ao longo de 2026, a oferta de serviços e ações voltados à promoção da saúde e do bem-estar da população.",
+  "url": "https://www.vitoria.es.gov.br/noticia/implanon-saude-da-capital-registra-quase-3-mil-insercoes-do-metodo-contraceptivo-em-2026-58094",
+  "data": "2026-12-29T16:20-03:00",
+  "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2226,10 +2562,10 @@
   "resumo": "A Prefeitura de Cruzeiro do Sul, por meio da Casa Civil, entregou na manhã desta terça-feira, 29, na sede administrativa do município, kits de fogos de artifício aos representantes de sete vilas.",
   "url": "https://www.cruzeirodosul.ac.gov.br/post/prefeitura-entrega-fogos-%C3%A0s-sete-vilas-de-cruzeiro-do-sul-para-celebra%C3%A7%C3%A3o-da-virada-do-ano",
   "data": "2026-12-29T15:25-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2241,19 +2577,19 @@
   "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Prefeitura de São Luís inaugura Praça e Ecoponto no Parque dos Nobres",
-  "resumo": "A Prefeitura de São Luís tem levado uma série de melhorias na infraestrutura para vários...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/3999/prefeitura-de-sao-luis-inaugura-praca-e-ecoponto-no-parque-dos-nobres/",
+  "uf": "ES",
+  "cidade": "Guarapari",
+  "titulo": "IPTU 2027: contribuintes têm até 29 de janeiro para garantir 20% de desconto - PREFEITURA MUNICIPAL DE GUARAPARI - ES",
+  "resumo": "IPTU 2027 já está disponível para pagamento. Carnê será entregue nas residências pelos Correios, mas o DAM também pode ser obtido pelo site da Prefeitura ou presencialmente.",
+  "url": "https://www.guarapari.es.gov.br/noticia/ler/2693/iptu-2027-contribuintes-tem-ate-29-de-janeiro-para-garantir-20-de-desconto",
   "data": "2026-12-29T12:00-03:00",
-  "tema": "Meio ambiente",
-  "acao": false,
+  "tema": "Impostos e serviços",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MG",
@@ -2265,7 +2601,19 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Prefeitura de Santarém solicita reforço e continuidade do apoio federal e estadual no combate às queimadas",
+  "resumo": "Ofício encaminhado aos governos Federal e Estadual aponta agravamento da qualidade do ar, registra mais de 1,2 mil atendimentos de intoxicação por fumaça e apresenta medidas urgentes para proteger a população.",
+  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/prefeitura-de-santarem-solicita-reforco-e-continuidade-do-apoio-federal-e-estadual-no-combate-as-queimadas-s8nsc1",
+  "data": "2026-12-29T12:00-03:00",
+  "tema": "Impostos e serviços",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RR",
@@ -2277,7 +2625,19 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "SP",
+  "cidade": "São Paulo",
+  "titulo": "Programa Fique em Dia recebe inscrições até 26 de fevereiro de 2027 com descontos de até 95%",
+  "resumo": "Iniciativa da Prefeitura permite parcelar débitos municipais em até 120 vezes e também contempla empresas do Simples Nacional na regularização de dívidas de ISS",
+  "url": "https://prefeitura.sp.gov.br/w/programa-fique-em-dia-recebe-inscri%C3%A7%C3%B5es-at%C3%A9-26-de-fevereiro-de-2027-com-descontos-de-at%C3%A9-95-",
+  "data": "2026-12-29T12:00-03:00",
+  "tema": "Impostos e serviços",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2289,7 +2649,31 @@
   "tema": "Educação",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "SP",
+  "cidade": "Campos do Jordão",
+  "titulo": "Campos do Jordão espera 180 mil turistas no réveillon",
+  "resumo": "Taxa de ocupação hoteleira já está em 85%; queima de fogos no Morro do Elefante e show de Edson Cordeiro estão entre os destaques do feriadão",
+  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3159&c=21",
+  "data": "2026-12-29T10:59-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "SP",
+  "cidade": "Campos do Jordão",
+  "titulo": "Misoprostol Onde comprar (11)91296-4874 Cytotec Original",
+  "resumo": "O misoprostol, conhecido comercialmente em outros contextos pelo nome Cytotec  e um analogo sintetico da prostaglandina E1.",
+  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3155&c=3",
+  "data": "2026-12-29T10:59-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -2301,7 +2685,7 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -2313,43 +2697,43 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Comitê municipal avalia cenário das queimadas e elabora minuta de recomendação institucional em Santarém",
-  "resumo": "Reunião extraordinária reuniu representantes de órgãos ambientais, forças de segurança e Saúde para apresentar dados sobre os incêndios, a qualidade do ar e os impactos à população.",
-  "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/comite-municipal-avalia-cenario-das-queimadas-e-elabora-minuta-de-recomendacao-institucional-em-santarem-0lmmlr",
-  "data": "2026-12-28T20:56-03:00",
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Regional Pinheirinho tem construção de trincheiras, melhorias na drenagem e ampliação de unidade de saúde",
+  "resumo": "O ano também contou com requalificação de ruas e de espaços de lazer. Em andamento, o Hospital Veterinário Municipal ficará dentro do Parque África, que também está sendo construído",
+  "url": "https://www.curitiba.pr.gov.br/noticias/regional-pinheirinho-tem-construcao-de-trincheiras-melhorias-na-drenagem-e-ampliacao-de-unidade-de-saude/86440?utm_content=mldn",
+  "data": "2026-12-29T10:00-03:00",
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "PA",
-  "cidade": "Santarém",
-  "titulo": "Decreto municipal suspende atividades esportivas e de lazer em espaços públicos de Santarém",
-  "resumo": "Decreto nº 884/2026 estabelece restrições enquanto persistirem os índices críticos de qualidade do ar e a situação de emergência em saúde pública.",
-  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/decreto-municipal-suspende-atividades-esportivas-e-de-lazer-em-espacos-publicos-de-santarem-flskw7",
-  "data": "2026-12-28T19:49-03:00",
-  "tema": "Esporte",
-  "acao": false,
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Mecenato Subsidiado: a partir de 2027, pedidos de incentivo do ISS e do IPTU passam a ser feitos eletronicamente",
+  "resumo": "Artistas, coletivos e produtores culturais de todas as regiões da cidade passam a ter o mesmo acesso ao serviço, sem precisar se deslocar até a Prefeitura nem ajustar sua rotina ao horário de atendimento presencial.",
+  "url": "https://www.curitiba.pr.gov.br/noticias/mecenato-subsidiado-a-partir-de-2027-pedidos-de-incentivo-do-iss-e-do-iptu-passam-a-ser-feitos-eletronicamente/86606?utm_content=mldn",
+  "data": "2026-12-29T09:20-03:00",
+  "tema": "Impostos e serviços",
+  "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Prefeitura de Macapá homologa estágio probatório de 239 professores da rede municipal",
-  "resumo": "A Prefeitura de Macapá realizou, nesta segunda-feira, 28, no auditório da Prefeitura, a cerimônia de homologação do estágio probatório de 239 professores da rede municipal de Educação.",
-  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-homologa-estagio-probatorio-de-239-professores-da-rede-municipal/",
-  "data": "2026-12-28T19:32-03:00",
-  "tema": "Educação",
+  "uf": "SP",
+  "cidade": "Campos do Jordão",
+  "titulo": "Site oficial do município sofre ataque hacker",
+  "resumo": "A Prefeitura de Campos do Jordão informa que o site institucional sofreu um ataque hacker, que resultou na alteração indevida de sua página inicial.Esclarecemos que, até o momento, não foram identificados vazamentos ou acessos indevidos a dados pessoais ou…",
+  "url": "https://www.camposdojordao.sp.gov.br/noticias/?i=3158&c=14",
+  "data": "2026-12-28T15:43-03:00",
+  "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2361,7 +2745,7 @@
   "tema": "Saúde",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "CE",
@@ -2373,7 +2757,7 @@
   "tema": "Cultura e turismo",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "CE",
@@ -2385,7 +2769,7 @@
   "tema": "Trânsito e obras",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "CE",
@@ -2397,31 +2781,43 @@
   "tema": "Cultura e turismo",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Prefeitura de São Luís já doou mais de 3.700 mudas por meio do programa Link Verde",
-  "resumo": "A Prefeitura de São Luís, por meio do Instituto Municipal da Paisagem Urbana (Impur) e da...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/3997/prefeitura-de-sao-luis-ja-doou-mais-de-3700-mudas-por-meio-do-programa-link-verde/",
-  "data": "2026-12-28T12:00-03:00",
-  "tema": "Cidade",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Carnaval 2027: São Luís oferece opções de lazer, cultura e turismo além dos circuitos da folia",
-  "resumo": "Quem escolhe São Luís como destino para o Carnaval 2027 pode aproveitar a viagem para conhecer...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/3996/carnaval-2027-sao-luis-oferece-opcoes-de-lazer-cultura-e-turismo-alem-dos-circuitos-da-folia/",
+  "uf": "ES",
+  "cidade": "Guarapari",
+  "titulo": "Réveillon Guarapari 2027 terá mais de 10 pontos de queima de fogos e shows na Praia do Morro e em Meaípe - PREFEITURA MUNICIPAL DE GUARAPARI - ES",
+  "resumo": "Programação começa às 20h30 e levará a celebração da virada do ano a diferentes regiões do município, das praias ao interior.",
+  "url": "https://www.guarapari.es.gov.br/noticia/ler/2694/reveillon-guarapari-2027-tera-mais-de-10-pontos-de-queima-de-fogos-e-shows-na-praia-do-morro-e-em-meaipe",
   "data": "2026-12-28T12:00-03:00",
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Comitê municipal avalia cenário das queimadas e elabora minuta de recomendação institucional em Santarém",
+  "resumo": "Reunião extraordinária reuniu representantes de órgãos ambientais, forças de segurança e Saúde para apresentar dados sobre os incêndios, a qualidade do ar e os impactos à população.",
+  "url": "https://santarem.pa.gov.br/noticias/meio-ambiente/comite-municipal-avalia-cenario-das-queimadas-e-elabora-minuta-de-recomendacao-institucional-em-santarem-0lmmlr",
+  "data": "2026-12-28T12:00-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PA",
+  "cidade": "Santarém",
+  "titulo": "Decreto municipal suspende atividades esportivas e de lazer em espaços públicos de Santarém",
+  "resumo": "Decreto nº 884/2026 estabelece restrições enquanto persistirem os índices críticos de qualidade do ar e a situação de emergência em saúde pública.",
+  "url": "https://santarem.pa.gov.br/noticias/governo-e-administracao/decreto-municipal-suspende-atividades-esportivas-e-de-lazer-em-espacos-publicos-de-santarem-flskw7",
+  "data": "2026-12-28T12:00-03:00",
+  "tema": "Esporte",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RR",
@@ -2433,7 +2829,7 @@
   "tema": "Emprego e cursos",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "RR",
@@ -2445,19 +2841,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "RR",
-  "cidade": "Boa Vista",
-  "titulo": "OPERAÇÃO VERÃO - SMTRAN e Guarda Municipal reforçam fiscalização nos balneários de Boa Vista",
-  "resumo": "Ação busca garantir a segurança dos frequentadores, prevenir acidentes e coibir irregularidades durante o período de maior movimento nas praias",
-  "url": "https://boavista.rr.gov.br/noticias/2026/12/operacao-verao-smtran-e-guarda-municipal-reforcam-fiscalizacao-nos-balnearios-de-boa-vista",
-  "data": "2026-12-28T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2469,7 +2853,7 @@
   "tema": "Cidade",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "MS",
@@ -2481,7 +2865,7 @@
   "tema": "Impostos e serviços",
   "acao": true,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -2493,7 +2877,19 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "PR",
+  "cidade": "Curitiba",
+  "titulo": "Defesa Civil coordena ações de prevenção e resposta aos impactos do fenômeno El Niño",
+  "resumo": "Além dos atendimentos à população durante e depois das fortes chuvas, profissionais se concentraram na prevenção e capacitaram 2.886 pessoas de diversos segmentos",
+  "url": "https://www.curitiba.pr.gov.br/noticias/defesa-civil-coordena-acoes-de-prevencao-e-resposta-aos-impactos-do-fenomeno-el-nino/86480?utm_content=mldn",
+  "data": "2026-12-28T10:00-03:00",
+  "tema": "Alerta e emergência",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AC",
@@ -2502,10 +2898,10 @@
   "resumo": "Os participantes da 6ª Corrida da Virada José Oliveira da Conceição, em Cruzeiro do Sul, deverão retirar os kits da competição nesta terça-feira, 29. A entrega será realizada das 9h às 16h, no Centro Educacional e Cultural de Cruzeiro do Sul (Ceanom).",
   "url": "https://www.cruzeirodosul.ac.gov.br/post/kits-da-corrida-da-virada-ser%C3%A3o-entregues-nesta-ter%C3%A7a-feira-29-em-cruzeiro-do-sul",
   "data": "2026-12-28T09:29-03:00",
-  "tema": "Cultura e turismo",
+  "tema": "Esporte",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  },
  {
   "uf": "AM",
@@ -2517,54 +2913,6 @@
   "tema": "Cultura e turismo",
   "acao": false,
   "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Prefeitura de Macapá celebra o espírito natalino e fortalece o empreendedorismo local no Feirão do Empreendedor no São José",
-  "resumo": "O espírito natalino, a cultura e o empreendedorismo local se encontraram neste sábado, 26, no Residencial São José.",
-  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-celebra-o-espirito-natalino-e-fortalece-o-empreendedorismo-local-no-feirao-do-empreendedor-no-sao-jose/",
-  "data": "2026-12-26T23:33-03:00",
-  "tema": "Emprego e cursos",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Prefeitura de Macapá apoia comemoração dos 55 anos do Banco da Amizade",
-  "resumo": "Neste sábado, 26, a Prefeitura de Macapá, por meio da Fundação Municipal de Cultura (Fumcult), prestou apoio estrutural e institucional à comemoração dos 55 anos do Banco da Amizade, realizada no bairro Laguinho, na Zona Norte da capital.",
-  "url": "https://agencia.macapa.ap.gov.br/prefeitura-de-macapa-apoia-comemoracao-dos-55-anos-do-banco-da-amizade/",
-  "data": "2026-12-26T18:17-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "MA",
-  "cidade": "São Luís",
-  "titulo": "Virada São Luís 2027 terá dois dias de shows, queima de fogos e primeiro grito de Carnaval na...",
-  "resumo": "A Prefeitura de São Luís prepara dois dias de festa para celebrar a chegada de 2027 com...",
-  "url": "https://www.saoluis.ma.gov.br/portal/noticias/0/3/3995/virada-sao-luis-2027-tera-dois-dias-de-shows-queima-de-fogos-e-primeiro-grito-de-carnaval-na-cidade-da-alegria/",
-  "data": "2026-12-26T12:00-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
- },
- {
-  "uf": "AP",
-  "cidade": "Macapá",
-  "titulo": "Macapá tem festa na hora da virada! Prefeitura anuncia quatro dias de shows com atrações nacionais",
-  "resumo": "Macapá vai receber 2027 com quatro dias de festa, música e atrações para diferentes públicos. A Prefeitura anunciou, nesta quinta-feira, 24, a programação do Réveillon, que será realizado na Praça Jacy Barata, reunindo artistas locais, regionais e nacionais.",
-  "url": "https://agencia.macapa.ap.gov.br/macapa-tem-festa-na-hora-da-virada-prefeitura-anuncia-quatro-dias-de-shows-com-atracoes-nacionais/",
-  "data": "2026-12-25T12:48-03:00",
-  "tema": "Cultura e turismo",
-  "acao": false,
-  "origem": "site",
-  "visto": "2027-01-01T03:51-03:00"
+  "visto": "2027-01-01T04:00-03:00"
  }
 ]

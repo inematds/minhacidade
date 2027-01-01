@@ -109,7 +109,13 @@
   "lon": -38.5011,
   "fuso": "America/Sao_Paulo",
   "ddd": "71",
-  "slug": "salvador"
+  "slug": "salvador",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://agenciadenoticias.salvador.ba.gov.br/"
+   }
+  ]
  },
  {
   "uf": "BA",
@@ -122,7 +128,13 @@
   "lon": -39.0643,
   "fuso": "America/Sao_Paulo",
   "ddd": "73",
-  "slug": "porto-seguro"
+  "slug": "porto-seguro",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://portoseguro.ba.gov.br/"
+   }
+  ]
  },
  {
   "uf": "CE",
@@ -147,7 +159,13 @@
   "lon": -40.5127,
   "fuso": "America/Sao_Paulo",
   "ddd": "88",
-  "slug": "jijoca-de-jericoacoara"
+  "slug": "jijoca-de-jericoacoara",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://www.jijocadejericoacoara.ce.gov.br/informa.php"
+   }
+  ]
  },
  {
   "uf": "DF",
@@ -159,7 +177,13 @@
   "lon": -47.9297,
   "fuso": "America/Sao_Paulo",
   "ddd": "61",
-  "slug": "brasilia"
+  "slug": "brasilia",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://agenciabrasilia.df.gov.br/noticias/"
+   }
+  ]
  },
  {
   "uf": "ES",
@@ -184,7 +208,13 @@
   "lon": -40.5093,
   "fuso": "America/Sao_Paulo",
   "ddd": "27",
-  "slug": "guarapari"
+  "slug": "guarapari",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://www.guarapari.es.gov.br/noticias"
+   }
+  ]
  },
  {
   "uf": "GO",
@@ -209,7 +239,13 @@
   "lon": -48.6246,
   "fuso": "America/Sao_Paulo",
   "ddd": "64",
-  "slug": "caldas-novas"
+  "slug": "caldas-novas",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://www.caldasnovas.go.gov.br/"
+   }
+  ]
  },
  {
   "uf": "MA",
@@ -234,7 +270,13 @@
   "lon": -42.8232,
   "fuso": "America/Sao_Paulo",
   "ddd": "98",
-  "slug": "barreirinhas"
+  "slug": "barreirinhas",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://barreirinhas.ma.gov.br/"
+   }
+  ]
  },
  {
   "uf": "MT",
@@ -321,7 +363,13 @@
   "lon": -48.4898,
   "fuso": "America/Sao_Paulo",
   "ddd": "91",
-  "slug": "belem"
+  "slug": "belem",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://agenciabelem.com.br/"
+   }
+  ]
  },
  {
   "uf": "PA",
@@ -409,7 +457,13 @@
   "lon": -35.0609,
   "fuso": "America/Sao_Paulo",
   "ddd": "81",
-  "slug": "ipojuca"
+  "slug": "ipojuca",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://ipojuca.pe.gov.br/noticias/"
+   }
+  ]
  },
  {
   "uf": "PI",
@@ -484,7 +538,13 @@
   "lon": -35.0866,
   "fuso": "America/Sao_Paulo",
   "ddd": "84",
-  "slug": "tibau-do-sul"
+  "slug": "tibau-do-sul",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://tibaudosul.rn.gov.br/"
+   }
+  ]
  },
  {
   "uf": "RS",
@@ -571,7 +631,13 @@
   "lon": -48.5477,
   "fuso": "America/Sao_Paulo",
   "ddd": "48",
-  "slug": "florianopolis"
+  "slug": "florianopolis",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://www.pmf.sc.gov.br/noticias/index.php"
+   }
+  ]
  },
  {
   "uf": "SC",

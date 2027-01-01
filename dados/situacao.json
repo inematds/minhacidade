@@ -1,370 +1,370 @@
 {
  "AC/Rio Branco": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 10,
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 9,
   "via": "https://www.riobranco.ac.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-31T14:54-03:00"
  },
  "AC/Cruzeiro do Sul": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://www.cruzeirodosul.ac.gov.br/blog-feed.xml",
   "motivo": null,
   "ultima": "2027-01-01T02:00-03:00"
  },
  "AL/Maceió": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://maceio.al.gov.br/feed.rss",
   "motivo": null,
   "ultima": "2026-12-31T14:00-03:00"
  },
  "AL/Maragogi": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:01-03:00",
   "itens": 0,
   "via": null,
   "motivo": "HTTPError: HTTP Error 500: Internal Server Error",
   "ultima": null
  },
  "AP/Macapá": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 8,
-  "via": "https://agencia.macapa.ap.gov.br/noticias/",
-  "motivo": null,
+  "lida": "2027-01-01T04:01-03:00",
+  "itens": 0,
+  "via": null,
+  "motivo": "TimeoutError: The read operation timed out",
   "ultima": "2026-12-31T10:34-03:00"
  },
  "AP/Oiapoque": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
   "ultima": null
  },
  "AM/Manaus": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 14,
   "via": "https://www.manaus.am.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-31T20:16-03:00"
  },
  "AM/Parintins": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 6,
   "via": "https://www.parintins.am.gov.br/",
   "motivo": null,
   "ultima": "2026-12-31T16:46-03:00"
  },
  "BA/Salvador": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 0,
-  "via": null,
-  "motivo": "site no ar, sem notícia com data nos últimos dias",
-  "ultima": null
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 10,
+  "via": "https://agenciadenoticias.salvador.ba.gov.br/",
+  "motivo": null,
+  "ultima": "2027-01-01T01:13-03:00"
  },
  "BA/Porto Seguro": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "CE/Fortaleza": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 3,
   "via": "https://www.fortaleza.ce.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-28T12:00-03:00"
  },
  "CE/Jijoca de Jericoacoara": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "HTTPError: HTTP Error 404: Not Found",
   "ultima": null
  },
  "DF/Brasília": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 0,
-  "via": null,
-  "motivo": "site no ar, sem notícia com data nos últimos dias",
-  "ultima": null
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 10,
+  "via": "https://agenciabrasilia.df.gov.br/noticias/",
+  "motivo": null,
+  "ultima": "2027-01-01T01:08-03:00"
  },
  "ES/Vitória": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 1,
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 5,
   "via": "https://www.vitoria.es.gov.br/",
   "motivo": null,
   "ultima": "2026-12-30T17:00-03:00"
  },
  "ES/Guarapari": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 0,
-  "via": null,
-  "motivo": "site no ar, sem notícia com data nos últimos dias",
-  "ultima": null
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 3,
+  "via": "https://www.guarapari.es.gov.br/noticias",
+  "motivo": null,
+  "ultima": "2026-12-30T12:00-03:00"
  },
  "GO/Goiânia": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://www.goiania.go.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-31T16:10-03:00"
  },
  "GO/Caldas Novas": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "MA/São Luís": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 7,
+  "lida": "2027-01-01T04:01-03:00",
+  "itens": 1,
   "via": "https://www.saoluis.ma.gov.br/portal/noticias",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "MA/Barreirinhas": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "MT/Cuiabá": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:01-03:00",
   "itens": 10,
   "via": "https://www.cuiaba.mt.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "MT/Chapada dos Guimarães": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 3,
   "via": "https://www.chapadadosguimaraes.mt.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "MS/Campo Grande": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 5,
   "via": "https://www.campogrande.ms.gov.br/",
   "motivo": null,
   "ultima": "2026-12-31T14:56-03:00"
  },
  "MS/Bonito": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 1,
   "via": "https://www.bonito.ms.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-28T11:22-03:00"
  },
  "MG/Belo Horizonte": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 1,
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 10,
   "via": "https://prefeitura.pbh.gov.br/noticias",
   "motivo": null,
-  "ultima": "2026-12-31T11:50-03:00"
+  "ultima": "2026-12-31T12:35-03:00"
  },
  "MG/Ouro Preto": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 2,
   "via": "https://www.ouropreto.mg.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-30T12:00-03:00"
  },
  "PA/Belém": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "HTTPError: HTTP Error 404: Not Found",
   "ultima": null
  },
  "PA/Santarém": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 9,
   "via": "https://santarem.pa.gov.br/noticias",
   "motivo": null,
-  "ultima": "2026-12-31T23:19-03:00"
+  "ultima": "2026-12-31T12:00-03:00"
  },
  "PB/João Pessoa": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://www.joaopessoa.pb.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-31T20:00-03:00"
  },
  "PB/Campina Grande": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://campinagrande.pb.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-31T13:12-03:00"
  },
  "PR/Curitiba": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://www.curitiba.pr.gov.br/noticias/",
   "motivo": null,
-  "ultima": "2027-01-01T12:00-03:00"
+  "ultima": "2026-12-31T11:10-03:00"
  },
  "PR/Foz do Iguaçu": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://www.foz.pr.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-31T17:43-03:00"
  },
  "PE/Recife": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "HTTPError: HTTP Error 404: Not Found",
   "ultima": null
  },
  "PE/Ipojuca": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "PI/Teresina": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://www.teresina.pi.gov.br/feed/",
   "motivo": null,
   "ultima": "2026-12-30T16:51-03:00"
  },
  "PI/Parnaíba": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "RJ/Rio de Janeiro": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://prefeitura.rio/feed/",
   "motivo": null,
   "ultima": "2026-12-30T17:51-03:00"
  },
  "RJ/Paraty": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "RN/Natal": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://natal.rn.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "RN/Tibau do Sul": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
-  "motivo": "HTTPError: HTTP Error 404: Not Found",
+  "motivo": "TimeoutError: teto de tempo da cidade",
   "ultima": null
  },
  "RS/Porto Alegre": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 10,
   "via": "https://prefeitura.poa.br/noticias",
   "motivo": null,
   "ultima": "2026-12-31T14:28-03:00"
  },
  "RS/Gramado": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "HTTPError: HTTP Error 404: Not Found",
   "ultima": null
  },
  "RO/Porto Velho": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 1,
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 10,
   "via": "https://agencia.portovelho.ro.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "RO/Guajará-Mirim": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "TimeoutError: teto de tempo da cidade",
   "ultima": null
  },
  "RR/Boa Vista": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 7,
   "via": "https://boavista.rr.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-30T12:00-03:00"
  },
  "RR/Amajari": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "SC/Florianópolis": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:01-03:00",
   "itens": 0,
   "via": null,
-  "motivo": "site no ar, sem notícia com data nos últimos dias",
+  "motivo": "TimeoutError: teto de tempo da cidade",
   "ultima": null
  },
  "SC/Balneário Camboriú": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "SP/São Paulo": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 1,
-  "via": "https://prefeitura.sp.gov.br/",
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 3,
+  "via": "https://prefeitura.sp.gov.br/noticias",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "SP/Campos do Jordão": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 9,
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 4,
   "via": "https://www.camposdojordao.sp.gov.br/noticias",
   "motivo": null,
-  "ultima": "2027-01-01T12:00-03:00"
+  "ultima": "2026-12-30T14:23-03:00"
  },
  "SE/Aracaju": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",
   "ultima": null
  },
  "SE/Canindé de São Francisco": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "PermissionError: robots.txt não permite",
   "ultima": null
  },
  "TO/Palmas": {
-  "lida": "2027-01-01T03:51-03:00",
-  "itens": 6,
+  "lida": "2027-01-01T04:00-03:00",
+  "itens": 10,
   "via": "https://www.palmas.to.gov.br/core/noticias/",
   "motivo": null,
   "ultima": "2026-12-31T12:00-03:00"
  },
  "TO/Mateiros": {
-  "lida": "2027-01-01T03:51-03:00",
+  "lida": "2027-01-01T04:00-03:00",
   "itens": 0,
   "via": null,
   "motivo": "site no ar, sem notícia com data nos últimos dias",

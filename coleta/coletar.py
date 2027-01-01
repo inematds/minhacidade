@@ -29,14 +29,18 @@ GUARDA_DIAS = 30
 MESES = {m: i + 1 for i, m in enumerate(
     "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split())}
 MESES["marco"] = 3
+ARQ_VISTOS = DADOS / "vistos.json"       # links sem data já vistos, por cidade
+VISTOS = json.loads(ARQ_VISTOS.read_text()) if ARQ_VISTOS.exists() else {}
+NOVOS_VISTOS = {}
 MESES3 = {m[:3]: n for m, n in MESES.items()}
 
 TEMAS = [
+    ("Alerta e emergência", r"emerg[eê]ncia|temporal|temporais|alagamento|enchente|deslizamento|calamidade|estragos|defesa civil|cancelamento|falta de [aá]gua"),
     ("Saúde", r"sa[uú]de|vacina|ubs\b|upa\b|hospital|dengue|m[eé]dic|samu|consulta|exame"),
     ("Educação", r"escola|educa[cç]|matr[ií]cula|creche|aluno|professor|estudante|enem"),
     ("Trânsito e obras", r"tr[aâ]nsito|interdi|obra|pavimenta|asfalt|[oô]nibus|transporte|ponte|avenida|drenagem|viaduto|ciclovia"),
     ("Emprego e cursos", r"emprego|vaga|sine\b|concurso|processo seletivo|curso|capacita|est[aá]gio|empreended"),
-    ("Cultura e turismo", r"cultura|festival|show|r[eé]veillon|carnaval|turis|museu|teatro|m[uú]sica|exposi|natal\b.*(luz|encant)|feira|praia"),
+    ("Cultura e turismo", r"cultura|festival|show|r[eé]veillon|carnaval|turis|museu|teatro|m[uú]sica|exposi|(?<!-)\bfeiras?\b|praia"),
     ("Impostos e serviços", r"iptu|imposto|tribut|taxa|boleto|nota fiscal|refis|d[ií]vida|expediente|atendimento|hor[aá]rio|funcionamento|coleta de lixo|abre e fecha"),
     ("Assistência", r"assist[eê]ncia social|cras\b|bolsa fam|cadastro [uú]nico|cad[uú]nico|minha casa|moradia|acolhi|idoso|mulher"),
     ("Meio ambiente", r"ambient|reciclag|[aá]rvore|parque|defesa civil|chuva|temporal|animal|castra"),
@@ -46,10 +50,10 @@ TEMAS = [
 ACAO = re.compile(
     r"inscri[cç][aã]o|inscri[cç][oõ]es|inscrev|matr[ií]cula|rematr|vacina[cç]|prazo|at[eé] (o )?dia|[uú]ltim[oa]s? dias?|"
     r"concurso|processo seletivo|vagas|iptu|refis|interdi|desvio|expediente|funcionamento|hor[aá]rio|ponto facultativo|"
-    r"abertas?|agendamento|cadastr|plant[aã]o|coleta de lixo|abre e fecha|segunda via|recesso|desconto", re.I)
+    r"abertas?|agendamento|cadastr|plant[aã]o|coleta de lixo|abre e fecha|segunda via|recesso|desconto|saiba como|orienta|cancelamento|funcionar[aã]o|n[aã]o haver[aá]|proibi|convoca|situa[cç][aã]o de emerg", re.I)
 # Serviço do governo para ele mesmo: não é notícia para o morador.
 RUIDO = re.compile(
-    r"^(diário oficial|extrato|edital de convoca|aviso de licita|preg[aã]o|portaria|decreto n|dispensa de|chamamento p|"
+    r"^(ir para|pular para|diário oficial|extrato|edital de convoca|aviso de licita|preg[aã]o|portaria|decreto n|dispensa de|chamamento p|nota de (esclarecimento|pesar)|"
     r"leia mais|saiba mais|ver mais|veja mais|todas as not|mais not|not[ií]cias?$|acess|cookies|pol[ií]tica de|termos de|mapa do site|"
     r"portal da transpar|carta de servi|ouvidoria)", re.I)
 
@@ -59,6 +63,13 @@ def limpa(t):
     if "<" in t:
         t = re.sub(r"<(script|style)[\s\S]*?</\1>", " ", t, flags=re.I)
         t = re.sub(r"<[^>]+>", " ", t)
+    if "Ã" in t:                 # texto codificado duas vezes na origem
+        for enc in ("cp1252", "latin-1"):
+            try:
+                t = t.encode(enc).decode("utf-8")
+                break
+            except UnicodeError:
+                pass
     t = re.sub(r"[\u200b\ufeff\xad]", "", t).replace("\xa0", " ")
     return re.sub(r"\s+", " ", t).strip()
 
@@ -179,11 +190,13 @@ def le_feed(bruto, base):
 
 def arvore(bruto, ctype=""):
     m = re.search(rb'charset=["\']?([\w-]+)', bruto[:3000]) or re.search(rb"charset=([\w-]+)", ctype.encode())
-    enc = m[1].decode().lower() if m else "utf-8"
-    try:
-        txt = bruto.decode(enc)
-    except Exception:
-        txt = bruto.decode("utf-8", "replace")
+    try:                        # há site que declara latin-1 e entrega utf-8
+        txt = bruto.decode("utf-8")
+    except UnicodeDecodeError:
+        try:
+            txt = bruto.decode(m[1].decode().lower() if m else "latin-1", "replace")
+        except LookupError:
+            txt = bruto.decode("latin-1")
     return lhtml.fromstring(re.sub(r"^\s*<\?xml[^>]*\?>", "", txt))
 
 
@@ -196,7 +209,7 @@ def candidatos(doc, base):
         p = urlsplit(u)
         if not u.startswith("http") or u in visto or host not in p.netloc:
             continue
-        if re.search(r"\.(pdf|jpe?g|png|webp|docx?|xlsx?|zip|mp4)$", p.path, re.I) or re.search(r"/(tag|category|categoria|author|page|login|servicos?)/", p.path):
+        if re.search(r"\.(pdf|jpe?g|png|webp|docx?|xlsx?|zip|mp4)$", p.path, re.I) or re.search(r"/(tag|category|categoria|author|page|login|servicos?|pagina|transparencia|esic)/", p.path) or "e-page" in p.query:
             continue
         ultimo = [s for s in p.path.split("/") if s][-1:] or [""]
         marca = re.search(r"not[ií]cia|materia|news|/post|/blog|/artigo|/20\d\d/", p.path + "?" + p.query, re.I)
@@ -210,7 +223,46 @@ def candidatos(doc, base):
     return [(u, t) for _, _, u, t in sai]
 
 
-def le_artigo(site, url, rotulo=""):
+GENERICAS = set("prefeitura municipal municipio portal oficial site pagina agencia imprensa noticias noticia de da do das dos e a o".split())
+
+
+def generico(t, cidade):
+    """'Portal da Prefeitura de Belo Horizonte' é o nome do site, não o título da notícia."""
+    return not (set(re.findall(r"[a-z]+", sem_acento(t))) - GENERICAS - set(re.findall(r"[a-z]+", sem_acento(cidade))))
+
+
+def data_do_corpo(d, corpo, titulo):
+    """Data da notícia no texto da página. Cuidado: muitos sites mostram a data de HOJE no topo.
+    Ordem: elemento de publicação, rótulo 'Publicado em', data com hora, qualquer outra. Data de hoje sem hora não vale."""
+    def serve(x, com_hora):
+        return x and (com_hora or x.date() != AGORA.date())
+
+    for e in d.xpath("//time[contains(@id,'ublica') or contains(@class,'ublica')] | //*[contains(@class,'ublica') or contains(@id,'ublica')]")[:12]:
+        x = limpa((e.get("datetime") or "") + " " + e.text_content())
+        q = data_de(x) if len(x) < 140 else None
+        if serve(q, re.search(r"\d[:h]\d\d", x)):
+            return q
+    i = corpo.rfind(titulo[:40]) if titulo else -1
+    perto = [corpo[max(0, i - 300):i + 1100]] if i >= 0 else []
+    data = r"(?:\d{1,2}[/.]\d{1,2}[/.]20\d\d|\d{1,2}º? (?:de )?[a-zç]{3,9}\.?,? (?:de )?20\d\d)"
+    for trecho in perto + [corpo]:
+        m = re.search(r"(?:publicad[oa]|publica[cç][aã]o|postad[oa])\b.{0,45}?(" + data + r")", trecho, re.I)
+        if m and data_de(m[1]):
+            return data_de(m[1])
+        m = re.search(data + r"(?: às)?\W{1,5}\d{1,2}[:h]\d\d", trecho, re.I)
+        if m and data_de(m[0]):
+            return data_de(m[0])
+    for e in d.iter("time"):
+        x = (e.get("datetime") or "") + " " + limpa(e.text_content())
+        if serve(data_de(x), re.search(r"\d[:h]\d\d", x)):
+            return data_de(x)
+    for m in re.finditer(data, perto[0] if perto else corpo[:1200], re.I):
+        if serve(data_de(m[0]), False):
+            return data_de(m[0])
+    return None
+
+
+def le_artigo(site, url, rotulo="", cidade=""):
     u, bruto, ct = site.abre(url, 10)
     d = arvore(bruto, ct)
     meta = {}
@@ -221,28 +273,20 @@ def le_artigo(site, url, rotulo=""):
     cru = bruto.decode("utf-8", "replace")
     ld = re.search(r'"datePublished"\s*:\s*"([^"]+)"', cru)
     quando = None
-    for v in (meta.get("article:published_time"), ld and ld[1], meta.get("datepublished"), meta.get("dc.date"), meta.get("date")):
+    for v in (meta.get("article:published_time"), ld and ld[1], meta.get("datepublished"), meta.get("dc.date")):
         quando = quando or data_de(v)
-    hs = [limpa(h.text_content()) for h in d.iter("h1") if len(limpa(h.text_content())) > 18]
-    titulo = hs[0] if hs else limpa(meta.get("og:title"))
-    if len(titulo) < 18:
-        titulo = rotulo if len(rotulo) >= 18 else limpa(d.findtext(".//title"))
-    for s in d.xpath("//script|//style|//nav|//header[.//nav]|//footer"):
+    opcoes = [limpa(h.text_content()) for h in d.iter("h1")] + [limpa(meta.get("og:title")), rotulo, limpa(d.findtext(".//title"))] + [limpa(h.text_content()) for h in d.iter("h2")][:3]
+    titulo = next((o for o in opcoes if 18 <= len(o) <= 260 and not generico(o, cidade) and not RUIDO.search(o)), "")
+    for s in d.xpath("//script|//style|//nav|//footer"):
         s.drop_tree()
     corpo = re.sub(r"\s+", " ", d.text_content())
-    if not quando:
-        for t in d.iter("time"):
-            quando = quando or data_de(t.get("datetime")) or data_de(limpa(t.text_content()))
-    if not quando:
-        i = corpo.find(titulo[:40]) if titulo else -1
-        ini = max(0, i - 250) if i >= 0 else 0
-        quando = data_de(corpo[ini:ini + 1100])
+    quando = quando or data_do_corpo(d, corpo, titulo)
     txt = limpa(meta.get("og:description") or meta.get("description"))
     paras = [limpa(p.text_content()) for p in d.iter("p")]
     paras = [p for p in paras if len(p) > 90 and not re.search(r"cookie|javascript|todos os direitos", p, re.I)]
     if paras and (len(txt) < 70 or sem_acento(txt)[:30] == sem_acento(titulo)[:30] or re.search(r"site oficial|portal (oficial )?d[ae]|prefeitura municipal de [\w ]+$", txt, re.I)):
         txt = paras[0]
-    return {"titulo": titulo, "url": u.split("#")[0], "resumo": txt, "data": quando}
+    return {"titulo": titulo, "url": u.split("#")[0], "resumo": txt, "reserva": paras[0] if paras else "", "data": quando}
 
 
 def varre(c, conhecidas, dias):
@@ -250,8 +294,14 @@ def varre(c, conhecidas, dias):
     fim = time.time() + TETO_CIDADE
     site, corte = Site(fim), AGORA - timedelta(days=dias)
     erros, melhor, via = [], [], None
+    chave = f'{c["uf"]}/{c["nome"]}'
 
     def fresca(i):
+        if not i["data"]:       # site sem data: vale o dia em que apareceu, se a cidade já foi lida antes
+            novo = i["url"] not in VISTOS.get(chave, {})
+            NOVOS_VISTOS.setdefault(chave, {})[i["url"]] = AGORA.date().isoformat()
+            if novo and chave in VISTOS:
+                i["data"], i["vista"] = AGORA, True
         return bool(i["data"]) and corte <= i["data"] <= AGORA + timedelta(hours=14)
 
     def tenta_feed(u):
@@ -271,7 +321,7 @@ def varre(c, conhecidas, dias):
                 sai.append({**k, "data": data_de(k["data"])})
                 continue
             try:
-                sai.append(le_artigo(site, url, rot))
+                sai.append(le_artigo(site, url, rot, c["nome"]))
             except Exception:
                 pass
         return sai
@@ -318,10 +368,18 @@ def varre(c, conhecidas, dias):
                     except Exception as e:
                         erros.append(f"{type(e).__name__}: {str(e)[:60]}")
     sai, tit = [], set()
+    vezes = {}
+    for i in melhor:             # descrição igual em várias notícias é do site, não da notícia
+        vezes[limpa(i["resumo"])] = vezes.get(limpa(i["resumo"]), 0) + 1
+    for i in melhor:
+        if vezes[limpa(i["resumo"])] > 1:
+            i["resumo"] = i.get("reserva", "") if limpa(i.get("reserva", "")) != limpa(i["resumo"]) else ""
     for i in sorted(melhor, key=lambda i: i["data"], reverse=True):
         t = re.sub(r"\s*[|–-]\s*(Prefeitura|Portal|Munic[ií]pio)\b.*$", "", limpa(i["titulo"]))
+        if t.isupper():
+            t = t.capitalize()
         k = sem_acento(t)[:70]
-        if len(t) < 18 or RUIDO.search(t) or k in tit:
+        if len(t) < 18 or generico(t, c["nome"]) or RUIDO.search(t) or k in tit:
             continue
         tit.add(k)
         r = resumo(i["resumo"], t)
@@ -330,7 +388,7 @@ def varre(c, conhecidas, dias):
         tema = next((n for n, p in TEMAS if re.search(p, t, re.I)), None) or next((n for n, p in TEMAS if re.search(p, r, re.I)), "Cidade")
         sai.append({"uf": c["uf"], "cidade": c["nome"], "titulo": t, "resumo": r, "url": i["url"],
                     "data": i["data"].isoformat(timespec="minutes"), "tema": tema,
-                    "acao": bool(ACAO.search(t)), "origem": "site"})
+                    "acao": bool(ACAO.search(t)), "origem": "site", **({"vista": True} if i.get("vista") else {})})
     motivo = None if sai else (erros[-1] if erros and not via else "site no ar, sem notícia com data nos últimos dias")
     return c, sai, via, motivo
 
@@ -349,6 +407,10 @@ def main():
     conhecidas = {n["url"]: n for n in antigas}
     with ThreadPoolExecutor(60) as p:
         res = list(p.map(lambda c: varre(c, conhecidas, a.dias), alvo))
+        # segunda chance para site que só demorou
+        lentas = [r[0] for r in res if not r[1] and re.search(r"Timeout|timed out|HTTP Error 5", r[3] or "")]
+        de_novo = {r[0]["nome"]: r for r in p.map(lambda c: varre(c, conhecidas, a.dias), lentas)}
+        res = [de_novo.get(r[0]["nome"], r) if not r[1] else r for r in res]
     for c, itens, via, motivo in res:
         k = f'{c["uf"]}/{c["nome"]}'
         for i in itens:
@@ -360,6 +422,9 @@ def main():
     validas = {(c["uf"], c["nome"]) for c in cidades}
     lim = (AGORA - timedelta(days=GUARDA_DIAS)).isoformat()
     novas = sorted((n for n in conhecidas.values() if n["data"] >= lim and (n["uf"], n["cidade"]) in validas), key=lambda n: n["data"], reverse=True)
+    for k, v in NOVOS_VISTOS.items():
+        VISTOS[k] = dict(list({**VISTOS.get(k, {}), **v}.items())[-200:])
+    ARQ_VISTOS.write_text(json.dumps(VISTOS, ensure_ascii=False, indent=0))
     arq.write_text(json.dumps(novas, ensure_ascii=False, indent=1))
     sit.write_text(json.dumps(situ, ensure_ascii=False, indent=1))
     cheias = sum(1 for _, i, _, _ in res if i)
