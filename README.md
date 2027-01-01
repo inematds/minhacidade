@@ -15,7 +15,7 @@ Piloto com 53 cidades: as 27 capitais e uma cidade turística de cada estado (o 
 5. ⚙️ **Publicar** — `./rodar.sh` testa as regras (`testes/testa_regras.py`), faz os passos 1 a 4 e dá commit e push; o GitHub Pages põe no ar. Ensaio: `./rodar.sh --sem-publicar`.
 6. 🧠 **Trocar cidade ou fonte** — editar `dados/cidades.json`. O campo `fontes` aponta a página de notícias quando o leitor não a acha sozinho.
 
-Não usa IA: nada é reescrito, então não há gasto de cota nem risco de a IA mudar o que a prefeitura disse.
+As notícias não passam por IA: nada é reescrito, então não há gasto de cota nem risco de a IA mudar o que a prefeitura disse. A única IA é a segunda validação das mensagens do cidadão (`recebe/juiz.py`, Claude pela assinatura), que só aprova ou segura, e ainda não está ligada a canal nenhum.
 
 ## Limites conhecidos
 
@@ -23,7 +23,7 @@ Não usa IA: nada é reescrito, então não há gasto de cota nem risco de a IA 
 - A notícia é a versão da prefeitura. Não copiamos fotos nem o texto inteiro.
 - "Pede a sua atenção" é escolhido por palavras do título e pode errar.
 - Envio de notícia por e-mail da prefeitura: planejado, não está no ar.
-- Mensagens do cidadão: o filtro e o anonimato estão em `recebe/filtro.py`, mas nenhum canal está ligado. Plano em `PLANO.md`.
+- Mensagens do cidadão: regras e anonimato em `recebe/filtro.py`, segunda validação em `recebe/juiz.py`. Nenhum canal está ligado. Plano em `PLANO.md`.
 - "Urgente" na capa é escolhido por palavras do título e pode errar.
 
 ## Precisa de

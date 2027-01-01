@@ -6,7 +6,7 @@ from pathlib import Path
 
 R = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(R / "coleta"), str(R / "recebe")]
-import filtro, nacional
+import filtro, juiz, nacional
 
 a = filtro.avalia("O poste da minha rua está apagado há três semanas.")
 assert a["estado"] == "fila" and not a["motivos"]
@@ -39,4 +39,13 @@ ns = nacional.le_feed(f"<rss><channel>{item('esportes', 'Time vence a final')}{i
 assert [n["secao"] for n in ns] == ["internacional", "economia"]
 assert nacional.junta(ns, ns, datetime(2027, 1, 1, tzinfo=timezone.utc)).__len__() == 2
 assert nacional.junta(ns, [], datetime(2027, 2, 1, tzinfo=timezone.utc)) == []
-print("OK: filtro e destaques")
+# segunda validação com juiz de mentira: o teste diário não gasta cota
+MSG = "O poste da minha rua está apagado há três semanas."
+sim, nao = (lambda t: {"decisao": "publicar", "motivo": "ok"}), (lambda t: {"decisao": "segurar", "motivo": "dúvida"})
+def cai(t): raise TimeoutError
+assert juiz.processa(MSG, sim)["estado"] == "aprovada"
+assert juiz.processa(MSG, nao)["estado"] == juiz.processa(MSG, cai)["estado"] == "retida"
+assert juiz.processa(MSG, lambda t: {"outra": 1})["estado"] == "retida"
+assert juiz.processa(MSG, lambda t: {"decisao": "talvez", "motivo": ""})["estado"] == "retida"
+assert juiz.processa("O secretário é um ladrão e todo mundo sabe disso", sim)["estado"] == "retida"
+print("OK: filtro, segunda validação e destaques")

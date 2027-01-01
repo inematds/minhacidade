@@ -1,7 +1,7 @@
 """Entrada de mensagens do cidadão: remetente anônimo e filtro ético por regras.
 
 Ainda NÃO está ligado a Telegram nem WhatsApp. Nada aqui publica: o melhor resultado possível é "fila",
-que significa esperar a leitura de uma pessoa. Regra automática não reconhece nome nem acusação disfarçada.
+que segue para a segunda validação (juiz.py). Regra automática não reconhece nome nem acusação disfarçada.
 """
 import hashlib, hmac, re
 

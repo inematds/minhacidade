@@ -13,7 +13,7 @@ timeout 90 python3 coleta/nacional.py || echo "Agência Brasil não respondeu; a
 python3 gerar.py || falhou "montar as páginas"
 python3 testes/conferir.py || falhou "conferência"
 [ "${1:-}" = "--sem-publicar" ] && exit 0
-git add -A
+git add -A -- . ':(exclude)guia'      # guia é publicado à parte; nunca sai pela metade na edição
 git diff --cached --quiet || git -c user.name=inematds -c user.email=inematds@gmail.com commit -qm "Edição de $(date +%d/%m/%Y)"
 git push -q origin main || falhou "publicar"
 echo "publicado: $(git log --oneline -1)"

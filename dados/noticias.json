@@ -2,6 +2,31 @@
  {
   "uf": "MA",
   "cidade": "Barreirinhas",
+  "titulo": "Secretaria municipal de assistência social",
+  "resumo": "",
+  "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-assistencia-social",
+  "data": "2027-01-01T04:53-03:00",
+  "tema": "Assistência",
+  "acao": false,
+  "origem": "site",
+  "vista": true,
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
+  "uf": "RJ",
+  "cidade": "Rio de Janeiro",
+  "titulo": "Rio Réveillon 2027 reúne 5 milhões de pessoas nos palcos por toda a cidade",
+  "resumo": "Um clima de emoção, em meio a muitas novidades, marcou a chegada do Ano Novo no Rio de janeiro. O",
+  "url": "https://prefeitura.rio/cidade/rio-reveillon-2027-reune-5-milhoes-de-pessoas-nos-palcos-por-toda-a-cidade/",
+  "data": "2027-01-01T04:16-03:00",
+  "tema": "Cultura e turismo",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
+  "uf": "MA",
+  "cidade": "Barreirinhas",
   "titulo": "Secretaria municipal de administração e finanças",
   "resumo": "",
   "url": "https://www.barreirinhas.ma.gov.br/secretarias/secretaria-municipal-de-administracao-e-financas",
@@ -2450,6 +2475,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco reforça cuidado com a saúde da mulher e amplia ações de prevenção ao câncer",
+  "resumo": "Com vacinação contra o HPV e oferta do teste DNA-HPV na rede municipal fortalece o rastreamento e o diagnóstico precoce do câncer do colo do útero",
+  "url": "https://www.riobranco.ac.gov.br/semsa/prefeitura-de-rio-branco-reforca-cuidado-com-a-saude-da-mulher-e-amplia-acoes-de-prevencao-ao-cancer/",
+  "data": "2026-12-30T11:14-03:00",
+  "tema": "Saúde",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
   "uf": "AL",
   "cidade": "Maceió",
   "titulo": "Ação da eMulti incentiva mulheres a descobrirem novas possibilidades de atividade física",
@@ -2460,6 +2497,18 @@
   "acao": false,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco orienta população sobre itens proibidos durante o Réveillon da Família",
+  "resumo": "Medida busca garantir a segurança e o bem-estar do público que participará das festividades da virada do ano na Praça Plácido de Castro",
+  "url": "https://www.riobranco.ac.gov.br/noticias/prefeitura-de-rio-branco-orienta-populacao-sobre-itens-proibidos-durante-o-reveillon-da-familia/",
+  "data": "2026-12-30T11:02-03:00",
+  "tema": "Cultura e turismo",
+  "acao": true,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
  },
  {
   "uf": "PI",
@@ -2498,6 +2547,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco realiza vistorias técnicas para prevenir enxurradas e proteger moradores após chuvas",
+  "resumo": "Equipes da Defesa Civil e da SMCCI identificaram obstruções provocadas por lixo descartado irregularmente e programaram a desobstrução da rede de drenagem.",
+  "url": "https://www.riobranco.ac.gov.br/smcci/prefeitura-de-rio-branco-realiza-vistorias-tecnicas-para-prevenir-enxurradas-e-proteger-moradores-apos-chuvas/",
+  "data": "2026-12-30T10:55-03:00",
+  "tema": "Meio ambiente",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
   "uf": "RJ",
   "cidade": "Rio de Janeiro",
   "titulo": "Comlurb terá 6 mil garis na celebração do Réveillon",
@@ -2534,6 +2595,18 @@
   "visto": "2027-01-01T04:00-03:00"
  },
  {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco realiza programação especial do Natal de Luz, Amor e Esperança nesta quarta",
+  "resumo": "Desfile natalino, última apresentação do espetáculo Gloriarte e concurso de ornamentação de veículos estão entre as atrações das festividades na Praça da Revolução",
+  "url": "https://www.riobranco.ac.gov.br/natal/prefeitura-de-rio-branco-realiza-programacao-especial-do-natal-de-luz-amor-e-esperanca-nesta-quarta/",
+  "data": "2026-12-30T10:32-03:00",
+  "tema": "Emprego e cursos",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
   "uf": "PI",
   "cidade": "Teresina",
   "titulo": "Prazo para pagamento das taxas de licenciamento 2027 termina nesta quarta-feira (30)",
@@ -2544,6 +2617,18 @@
   "acao": true,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco realiza posse dos novos diretores eleitos das escolas municipais",
+  "resumo": "Solenidade aconteceu nesta terça-feira (29), no auditório da Secretaria Municipal de Educação",
+  "url": "https://www.riobranco.ac.gov.br/seme/prefeitura-de-rio-branco-realiza-posse-dos-novos-diretores-eleitos-das-escolas-municipais/",
+  "data": "2026-12-30T10:28-03:00",
+  "tema": "Educação",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
  },
  {
   "uf": "PI",
@@ -2628,6 +2713,42 @@
   "acao": false,
   "origem": "site",
   "visto": "2027-01-01T04:00-03:00"
+ },
+ {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco celebra 45 anos da Emurb e reconhece dedicação dos colaboradores em 2026",
+  "resumo": "Café da manhã reuniu trabalhadores e autoridades em um momento de confraternização, reconhecimento pelos serviços prestados à população e perspectivas para 2027",
+  "url": "https://www.riobranco.ac.gov.br/emurb/prefeitura-de-rio-branco-celebra-45-anos-da-emurb-e-reconhece-dedicacao-dos-colaboradores-em-2026/",
+  "data": "2026-12-29T18:54-03:00",
+  "tema": "Cidade",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Ação lúdica leva acolhimento a pacientes da Unacon",
+  "resumo": "Parceria entre Prefeitura, Governo do Acre e Circo Gloriarte levou alegria e esperança a pacientes em tratamento oncológico",
+  "url": "https://www.riobranco.ac.gov.br/assistencia-social/acao-ludica-leva-acolhimento-a-pacientes-da-unacon/",
+  "data": "2026-12-29T18:41-03:00",
+  "tema": "Assistência",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
+ },
+ {
+  "uf": "AC",
+  "cidade": "Rio Branco",
+  "titulo": "Prefeitura de Rio Branco anuncia mudanças no trânsito para a realização do Réveillon da Família",
+  "resumo": "Interdições e alterações no tráfego de veículos na região central terão início às 20h desta terça-feira, 29, e permanecerão até o encerramento da programação, no dia 1º de janeiro de 2027",
+  "url": "https://www.riobranco.ac.gov.br/rbtrans/prefeitura-de-rio-branco-anuncia-mudancas-no-transito-para-a-realizacao-do-reveillon-da-familia/",
+  "data": "2026-12-29T18:23-03:00",
+  "tema": "Trânsito e obras",
+  "acao": false,
+  "origem": "site",
+  "visto": "2027-01-01T04:53-03:00"
  },
  {
   "uf": "ES",
