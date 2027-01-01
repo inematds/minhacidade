@@ -2,7 +2,7 @@
 
 Um lugar para o cidadão achar o que importa da cidade dele, sem procurar em vários. A capa traz só o destaque do país (tragédias, emergências, tempo perigoso); cada cidade tem os avisos da prefeitura, o tempo, os telefones e onde reclamar. Edição nova toda manhã.
 
-**No ar:** https://inematds.github.io/minhacidade/ (depois: `minhacidade.inema.club`)
+**No ar:** https://minhacidade.inema.club/
 
 Piloto com 53 cidades: as 27 capitais e uma cidade turística de cada estado (o DF só tem Brasília). A lista está em `dados/cidades.json`.
 
