@@ -47,7 +47,13 @@
   "lon": -35.2267,
   "fuso": "America/Sao_Paulo",
   "ddd": "82",
-  "slug": "maragogi"
+  "slug": "maragogi",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://maragogi.al.gov.br/"
+   }
+  ]
  },
  {
   "uf": "AP",
@@ -72,7 +78,13 @@
   "lon": -51.8331,
   "fuso": "America/Sao_Paulo",
   "ddd": "96",
-  "slug": "oiapoque"
+  "slug": "oiapoque",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://oiapoque.portal.ap.gov.br/noticias"
+   }
+  ]
  },
  {
   "uf": "AM",
@@ -242,8 +254,8 @@
   "slug": "caldas-novas",
   "fontes": [
    {
-    "tipo": "lista",
-    "url": "https://www.caldasnovas.go.gov.br/"
+    "tipo": "feed",
+    "url": "https://www.caldasnovas.go.gov.br/feed/"
    }
   ]
  },
@@ -460,8 +472,8 @@
   "slug": "ipojuca",
   "fontes": [
    {
-    "tipo": "lista",
-    "url": "https://ipojuca.pe.gov.br/noticias/"
+    "tipo": "feed",
+    "url": "https://ipojuca.pe.gov.br/feed/"
    }
   ]
  },
@@ -488,7 +500,13 @@
   "lon": -41.7754,
   "fuso": "America/Sao_Paulo",
   "ddd": "86",
-  "slug": "parnaiba"
+  "slug": "parnaiba",
+  "fontes": [
+   {
+    "tipo": "lista",
+    "url": "https://www.parnaiba.pi.gov.br/noticias-geral"
+   }
+  ]
  },
  {
   "uf": "RJ",
@@ -541,8 +559,8 @@
   "slug": "tibau-do-sul",
   "fontes": [
    {
-    "tipo": "lista",
-    "url": "https://tibaudosul.rn.gov.br/"
+    "tipo": "feed",
+    "url": "https://tibaudosul.rn.gov.br/feed/"
    }
   ]
  },
@@ -594,7 +612,14 @@
   "lon": -65.3296,
   "fuso": "America/Porto_Velho",
   "ddd": "69",
-  "slug": "guajara-mirim"
+  "slug": "guajara-mirim",
+  "fontes": [
+   {
+    "tipo": "feed",
+    "url": "https://guajaramirim.ro.gov.br/feed/"
+   }
+  ],
+  "teto": 75
  },
  {
   "uf": "RR",
@@ -619,7 +644,13 @@
   "lon": -61.3692,
   "fuso": "America/Porto_Velho",
   "ddd": "95",
-  "slug": "amajari"
+  "slug": "amajari",
+  "fontes": [
+   {
+    "tipo": "feed",
+    "url": "https://amajari.rr.gov.br/feed/"
+   }
+  ]
  },
  {
   "uf": "SC",
@@ -635,7 +666,7 @@
   "fontes": [
    {
     "tipo": "lista",
-    "url": "https://www.pmf.sc.gov.br/noticias/index.php"
+    "url": "https://www.pmf.sc.gov.br/noticias/index.php?pagina=notultimas&menu=2"
    }
   ]
  },

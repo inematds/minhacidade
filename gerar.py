@@ -21,6 +21,7 @@ MES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro n
 REGIOES = [("Norte", "AC AP AM PA RO RR TO"), ("Nordeste", "AL BA CE MA PB PE PI RN SE"), ("Centro-Oeste", "DF GO MT MS"),
            ("Sudeste", "ES MG RJ SP"), ("Sul", "PR RS SC")]
 JANELA = 7       # dias de notícia na página
+ANTES = 30       # sem nada na janela, mostra as últimas até este limite, com aviso
 
 
 def le(n, padrao=None):
@@ -168,14 +169,15 @@ def link(n, t=None):
 
 def main():
     corte = AGORA - timedelta(days=JANELA)
-    por = {}
+    por, antes = {}, {}
     for n in NOT:
-        if dt(n["data"]) >= corte and n["url"].startswith(("http://", "https://")) and "/secretarias/" not in n["url"]:
-            por.setdefault((n["uf"], n["cidade"]), []).append(n)
+        if dt(n["data"]) >= AGORA - timedelta(days=ANTES) and n["url"].startswith(("http://", "https://")) and "/secretarias/" not in n["url"]:
+            (por if dt(n["data"]) >= corte else antes).setdefault((n["uf"], n["cidade"]), []).append(n)
     for c in CID:
         c["rota"] = f'{c["uf"].lower()}/{c["slug"]}/'
         c["estado"] = MAPA["ufs"][c["uf"]]["nome"]
         c["not"] = por.get((c["uf"], c["nome"]), [])
+        c["antes"] = [] if c["not"] else antes.get((c["uf"], c["nome"]), [])[:6]
         c["t"] = TMP["cidades"][c["ibge"]]
     tempo_de_hoje = TMP["cidades"][CID[0]["ibge"]]["dias"][0]["dia"] == HOJE.isoformat()
     com = [c for c in CID if c["not"]]
@@ -233,6 +235,10 @@ def cidade(c, ok_tempo):
         lis = "".join(f'<li{" class=prim" if i == 0 else ""} data-t="{E(n["tema"])}"><h3>{link(n)}</h3>{f"<p>{E(n["resumo"])}</p>" if n["resumo"] else ""}<div class="meta"><span>{data_not(n)}</span><span>{E(n["tema"])}</span>{link(n, "Ler na prefeitura")}</div></li>'
                       for i, n in enumerate(c["not"]))
         noticias = f'<h2 id="noticias">O que a prefeitura publicou</h2>{filtro}<ul class="not">{lis}</ul>'
+    elif c["antes"]:
+        lis = "".join(f'<li><h3>{link(n)}</h3>{f"<p>{E(n["resumo"])}</p>" if n["resumo"] else ""}<div class="meta"><span>{data_not(n)}</span><span>{E(n["tema"])}</span>{link(n, "Ler na prefeitura")}</div></li>' for n in c["antes"])
+        noticias = (f'<h2 id="noticias">As últimas que lemos da prefeitura</h2><p class="mut">Não encontramos notícia dos últimos {JANELA} dias. Estas são mais antigas: confira a data, porque um prazo pode já ter passado.</p>'
+                    f'<ul class="not antes">{lis}</ul><p><a href="{site}" target="_blank" rel="noopener">Abrir o site da prefeitura</a></p>')
     else:
         u = SIT.get(f'{c["uf"]}/{c["nome"]}', {}).get("ultima")
         noticias = (f'<h2 id="noticias">O que a prefeitura publicou</h2><div class="vazio"><h3>Nenhuma notícia dos últimos {JANELA} dias por aqui</h3>'
@@ -325,7 +331,7 @@ def apoio(com):
     corpo = f"""<article class="w texto"><h1>Como o minhacidade funciona</h1>
 <p>Toda manhã um programa visita o site oficial de cada prefeitura do piloto, lê as notícias novas e monta uma página por cidade. Ninguém reescreve o que a prefeitura disse.</p>
 <h2>A capa</h2><p>Na capa ficam só o tempo perigoso apontado pelo INMET e até 5 notícias da Agência Brasil: emergências e o que mexe com a vida de quase todo mundo. A escolha e o aviso de “Urgente” são automáticos, por palavras do título, e podem errar.</p>
-<h2>O que entra nas cidades</h2><p>Só notícia do site oficial, com data dos últimos {JANELA} dias. Mostramos o título, um trecho curto e o link para ler tudo na prefeitura. Não copiamos o texto inteiro nem as fotos.</p>
+<h2>O que entra nas cidades</h2><p>Só notícia do site oficial, com data dos últimos {JANELA} dias. Quando não há nenhuma, mostramos as últimas de até {ANTES} dias, com esse aviso. Mostramos o título, um trecho curto e o link para ler tudo na prefeitura. Não copiamos o texto inteiro nem as fotos.</p>
 <h2>O que é “Pede a sua atenção”</h2><p>São as notícias cujo título fala em prazo, inscrição, vacina, interdição ou mudança de horário. A escolha é automática, por palavras, e pode errar.</p>
 <h2>De quem é a informação</h2><p>A notícia é a versão da prefeitura, sem ouvir o outro lado. Para apuração independente, procure também os jornais da sua cidade.</p>
 <h2>E a previsão do tempo</h2><p>Os números vêm do Open-Meteo e os avisos de tempo severo vêm do INMET. Em emergência, siga a Defesa Civil: telefone 199.</p>

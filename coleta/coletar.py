@@ -32,6 +32,7 @@ MESES["marco"] = 3
 ARQ_VISTOS = DADOS / "vistos.json"       # links sem data já vistos, por cidade
 VISTOS = json.loads(ARQ_VISTOS.read_text()) if ARQ_VISTOS.exists() else {}
 NOVOS_VISTOS = {}
+ULTIMAS = {}             # data da notícia mais nova vista em cada cidade, mesmo fora da janela
 MESES3 = {m[:3]: n for m, n in MESES.items()}
 
 TEMAS = [
@@ -54,7 +55,7 @@ ACAO = re.compile(
 # Serviço do governo para ele mesmo: não é notícia para o morador.
 RUIDO = re.compile(
     r"^(ir para|pular para|diário oficial|extrato|edital de convoca|aviso de licita|preg[aã]o|portaria|decreto n|dispensa de|chamamento p|nota de (esclarecimento|pesar)|"
-    r"leia mais|saiba mais|ver mais|veja mais|todas as not|mais not|not[ií]cias?$|acess|cookies|pol[ií]tica de|termos de|mapa do site|"
+    r"arquivos para download|leia mais|saiba mais|ver mais|veja mais|todas as not|mais not|not[ií]cias?$|acess|cookies|pol[ií]tica de|termos de|mapa do site|"
     r"portal da transpar|carta de servi|ouvidoria)", re.I)
 
 
@@ -289,11 +290,26 @@ def le_artigo(site, url, rotulo="", cidade=""):
     return {"titulo": titulo, "url": u.split("#")[0], "resumo": txt, "reserva": paras[0] if paras else "", "data": quando}
 
 
+def le_embutida(doc, base):
+    """Site que traz a lista de notícias em JSON dentro da própria página (atributo data-page)."""
+    for e in doc.xpath("//*[@data-page]"):
+        try:
+            lista = json.loads(e.get("data-page"))["props"]["noticias"]
+        except (ValueError, KeyError, TypeError):
+            continue
+        lista = lista.get("data", []) if isinstance(lista, dict) else lista
+        return [{"titulo": limpa(n.get("title")), "url": urljoin(base, n["link"]), "resumo": n.get("excerpt") or "", "data": data_de(n.get("date"))}
+                for n in lista if isinstance(n, dict) and n.get("link") and n.get("title")]
+    return []
+
+
 def varre(c, conhecidas, dias):
-    """Tenta, na ordem: fontes fixas da cidade, feed do site, lista de notícias."""
-    fim = time.time() + TETO_CIDADE
+    """Tenta, na ordem: fontes fixas da cidade, feed do site, lista de notícias.
+    Sem nada na janela de dias, devolve as últimas de até GUARDA_DIAS."""
+    fim = time.time() + c.get("teto", TETO_CIDADE)
     site, corte = Site(fim), AGORA - timedelta(days=dias)
     erros, melhor, via = [], [], None
+    passadas, via_passadas = {}, None
     chave = f'{c["uf"]}/{c["nome"]}'
 
     def fresca(i):
@@ -305,13 +321,16 @@ def varre(c, conhecidas, dias):
         return bool(i["data"]) and corte <= i["data"] <= AGORA + timedelta(hours=14)
 
     def tenta_feed(u):
-        fu, b, _ = site.abre(u, 10)
+        fu, b, _ = site.abre(u, c.get("teto", 10))
         return le_feed(b, fu) if re.search(rb"<(rss|feed|rdf)", b[:3000], re.I) else []
 
     def tenta_lista(u):
         fu, b, ct = site.abre(u)
-        sai = []
-        for url, rot in candidatos(arvore(b, ct), fu)[:MAX_ARTIGOS + 6]:
+        doc = arvore(b, ct)
+        sai = le_embutida(doc, fu)
+        if sai:
+            return sai
+        for url, rot in candidatos(doc, fu)[:MAX_ARTIGOS + 6]:
             if len(sai) >= MAX_ARTIGOS or time.time() > fim:
                 break
             if RUIDO.search(rot or ""):
@@ -327,8 +346,14 @@ def varre(c, conhecidas, dias):
         return sai
 
     def usa(itens, rotulo):
-        nonlocal melhor, via
+        nonlocal melhor, via, via_passadas
         boas = [i for i in itens if fresca(i)]
+        for i in itens:
+            if i["data"] and i["data"] <= AGORA:
+                ULTIMAS[chave] = max(ULTIMAS.get(chave, i["data"]), i["data"])
+            if i["data"] and AGORA - timedelta(days=GUARDA_DIAS) <= i["data"] < corte:
+                passadas[i["url"]] = i
+                via_passadas = via_passadas or rotulo
         if len(boas) > len(melhor):
             melhor, via = boas, rotulo
         return len(boas)
@@ -367,6 +392,8 @@ def varre(c, conhecidas, dias):
                             break
                     except Exception as e:
                         erros.append(f"{type(e).__name__}: {str(e)[:60]}")
+    if not melhor and passadas:
+        melhor, via = list(passadas.values())[:MAX_ARTIGOS], via_passadas
     sai, tit = [], set()
     vezes = {}
     for i in melhor:             # descrição igual em várias notícias é do site, não da notícia
@@ -390,6 +417,8 @@ def varre(c, conhecidas, dias):
                     "data": i["data"].isoformat(timespec="minutes"), "tema": tema,
                     "acao": bool(ACAO.search(t)), "origem": "site", **({"vista": True} if i.get("vista") else {})})
     motivo = None if sai else (erros[-1] if erros and not via else "site no ar, sem notícia com data nos últimos dias")
+    if not sai and chave in ULTIMAS:
+        motivo = f"a última notícia com data é de {ULTIMAS[chave]:%d/%m/%Y}"
     return c, sai, via, motivo
 
 
@@ -408,17 +437,22 @@ def main():
     with ThreadPoolExecutor(60) as p:
         res = list(p.map(lambda c: varre(c, conhecidas, a.dias), alvo))
         # segunda chance para site que só demorou
-        lentas = [r[0] for r in res if not r[1] and re.search(r"Timeout|timed out|HTTP Error 5", r[3] or "")]
+        lentas = [r[0] for r in res if not r[1] and "teto" not in r[0] and re.search(r"Timeout|timed out|HTTP Error 5", r[3] or "")]
         de_novo = {r[0]["nome"]: r for r in p.map(lambda c: varre(c, conhecidas, a.dias), lentas)}
         res = [de_novo.get(r[0]["nome"], r) if not r[1] else r for r in res]
+    corte, cheias = AGORA - timedelta(days=a.dias), 0
     for c, itens, via, motivo in res:
+        novas_n = sum(datetime.fromisoformat(i["data"]) >= corte for i in itens)
+        cheias += bool(novas_n)
+        if itens and not novas_n:
+            motivo = f"nada nos últimos {a.dias} dias; {len(itens)} de até {GUARDA_DIAS} dias"
         k = f'{c["uf"]}/{c["nome"]}'
         for i in itens:
             i["visto"] = conhecidas.get(i["url"], {}).get("visto") or AGORA.isoformat(timespec="minutes")
             conhecidas[i["url"]] = i
-        situ[k] = {"lida": AGORA.isoformat(timespec="minutes"), "itens": len(itens), "via": via, "motivo": motivo,
-                   "ultima": itens[0]["data"] if itens else situ.get(k, {}).get("ultima")}
-        print(f'{"ok  " if itens else "VAZIO"} {k:<32} {len(itens):>3}  {via or ""}  {motivo or ""}')
+        situ[k] = {"lida": AGORA.isoformat(timespec="minutes"), "itens": novas_n, "via": via, "motivo": motivo,
+                   "ultima": itens[0]["data"] if itens else ULTIMAS[k].isoformat(timespec="minutes") if k in ULTIMAS else situ.get(k, {}).get("ultima")}
+        print(f'{"ok   " if novas_n else "antes" if itens else "VAZIO"} {k:<32} {len(itens):>3}  {via or ""}  {motivo or ""}')
     validas = {(c["uf"], c["nome"]) for c in cidades}
     lim = (AGORA - timedelta(days=GUARDA_DIAS)).isoformat()
     novas = sorted((n for n in conhecidas.values() if n["data"] >= lim and (n["uf"], n["cidade"]) in validas), key=lambda n: n["data"], reverse=True)
@@ -427,7 +461,6 @@ def main():
     ARQ_VISTOS.write_text(json.dumps(VISTOS, ensure_ascii=False, indent=0))
     arq.write_text(json.dumps(novas, ensure_ascii=False, indent=1))
     sit.write_text(json.dumps(situ, ensure_ascii=False, indent=1))
-    cheias = sum(1 for _, i, _, _ in res if i)
     print(f"\n{cheias} de {len(alvo)} cidades com notícia dos últimos {a.dias} dias · {len(novas)} notícias guardadas")
     return 0 if cheias >= len(alvo) * 0.4 or so else 1
 

@@ -25,6 +25,11 @@ ve(dc(f"<h1>{T}</h1><em>Data de Publicação: quarta-feira, 30 de dezembro de 20
 ve(c.generico("Portal da Prefeitura de Belo Horizonte", "Belo Horizonte") and not c.generico(T, "Belo Horizonte"), "título genérico")
 ve(c.limpa("JordÃ£o") == "Jordão" and c.limpa("OPERAÇÃO VERÃO") == "OPERAÇÃO VERÃO", "acento quebrado")
 
+emb = pag('<div data-page="{&quot;props&quot;:{&quot;noticias&quot;:{&quot;data&quot;:[{&quot;title&quot;:&quot;Vila Natalina aberta hoje&quot;,&quot;link&quot;:&quot;/noticia/1&quot;,&quot;date&quot;:&quot;31/12/2026&quot;}]}}}"></div>')
+e = c.le_embutida(emb, "https://x.gov.br/")
+ve(len(e) == 1 and e[0]["url"] == "https://x.gov.br/noticia/1" and e[0]["data"].strftime("%d/%m/%Y") == "31/12/2026", "não leu a lista embutida na página")
+ve(c.le_embutida(pag('<div data-page="quebrado"></div>'), "https://x.gov.br/") == [], "lista embutida quebrada")
+
 cid = json.loads((R / "dados/cidades.json").read_text())
 ve(len(cid) == 53 and sum(x["capital"] for x in cid) == 27, "a lista não tem 53 cidades com 27 capitais")
 paginas = [p for p in R.rglob("index.html") if "correio" not in p.parts and "guia" not in p.parts]

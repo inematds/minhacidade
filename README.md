@@ -38,12 +38,12 @@ Piloto com 53 cidades: as 27 capitais e uma cidade turística de cada estado (o 
 
 ## O processo, do início ao fim
 
-1. ⚙️ **Varrer as prefeituras** — `python3 coleta/coletar.py`. Abre o site oficial de cada cidade (feed, se houver; senão a lista de notícias), respeita o `robots.txt` e guarda título, trecho, data e link em `dados/noticias.json`. Sem data confiável, a notícia não entra; em site que nunca mostra a data, vale o dia em que ela apareceu, da segunda leitura em diante.
+1. ⚙️ **Varrer as prefeituras** — `python3 coleta/coletar.py`. Abre o site oficial de cada cidade (feed, se houver; senão a lista de notícias), respeita o `robots.txt` e guarda título, trecho, data e link em `dados/noticias.json`. Sem data confiável, a notícia não entra; em site que nunca mostra a data, vale o dia em que ela apareceu, da segunda leitura em diante. Cidade sem notícia nos últimos 7 dias mostra as últimas de até 30 dias, com esse aviso e fora de "Pede a sua atenção".
 2. ⚙️ **Ler o tempo** — `python3 coleta/tempo.py`. Previsão de 7 dias (Open-Meteo) e avisos de tempo severo (INMET) em `dados/tempo.json`.
 3. ⚙️ **Ler o país** — `python3 coleta/nacional.py`. Feed da Agência Brasil em `dados/nacional.json`; "grave" é decidido por palavras do título. Depois `python3 gerar.py` monta a capa curta com o mapa, a lista de cidades, uma página e um RSS por cidade, "Como funciona" e "Para prefeituras".
 4. ⚙️ **Conferir** — `python3 testes/conferir.py`. Links, datas, títulos e número mínimo de cidades. Se falhar, nada é publicado.
 5. ⚙️ **Publicar** — `./rodar.sh` testa as regras (`testes/testa_regras.py`), faz os passos 1 a 4 e dá commit e push; o GitHub Pages põe no ar. Ensaio: `./rodar.sh --sem-publicar`.
-6. 🧠 **Trocar cidade ou fonte** — editar `dados/cidades.json`. O campo `fontes` aponta a página de notícias quando o leitor não a acha sozinho.
+6. 🧠 **Trocar cidade ou fonte** — editar `dados/cidades.json`. O campo `fontes` aponta a página de notícias ou o feed quando o leitor não acha sozinho; `teto` dá mais segundos a um site muito lento.
 
 As notícias não passam por IA: nada é reescrito, então não há gasto de cota nem risco de a IA mudar o que a prefeitura disse. A única IA é a segunda validação das mensagens do cidadão (`recebe/juiz.py`, Claude pela assinatura), que só aprova ou segura, e ainda não está ligada a canal nenhum.
 
