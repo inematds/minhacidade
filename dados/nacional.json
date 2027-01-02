@@ -1,5 +1,47 @@
 [
  {
+  "titulo": "Com 10 minutos de fogos, 1 milhão acompanham virada em Fortaleza",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/com-10-minutos-de-fogos-1-milhao-acompanham-virada-em-fortaleza",
+  "data": "2027-01-01T17:37:00-03:00",
+  "secao": "geral",
+  "grave": false
+ },
+ {
+  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/mulher-morre-em-festa-de-ano-novo-em-salvador-apos-desabamento-em-bar",
+  "data": "2027-01-01T17:28:00-03:00",
+  "secao": "geral",
+  "grave": true
+ },
+ {
+  "titulo": "Bombeiros buscam 3 desaparecidos após naufrágio na Região dos Lagos",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/bombeiros-buscam-3-desaparecidos-apos-naufragio-na-regiao-dos-lagos",
+  "data": "2027-01-01T17:20:00-03:00",
+  "secao": "geral",
+  "grave": true
+ },
+ {
+  "titulo": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
+  "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados",
+  "data": "2027-01-01T16:59:00-03:00",
+  "secao": "meio-ambiente",
+  "grave": false
+ },
+ {
+  "titulo": "Paulista reúne milhares com queima de fogos de 16 minutos",
+  "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/paulista-reune-milhares-com-queima-de-fogos-de-16-minutos",
+  "data": "2027-01-01T16:22:00-03:00",
+  "secao": "geral",
+  "grave": false
+ },
+ {
+  "titulo": "Após alta hospitalar, Vorcaro passa Ano Novo na Papudinha",
+  "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2027-01/apos-alta-hospitalar-vorcaro-passa-ano-novo-na-papudinha",
+  "data": "2027-01-01T16:02:00-03:00",
+  "secao": "justica",
+  "grave": false
+ },
+ {
   "titulo": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2027-01/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde",
   "data": "2027-01-01T14:23:00-03:00",
